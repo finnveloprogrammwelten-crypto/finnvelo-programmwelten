@@ -122,7 +122,7 @@
           <li>TCG Sammelmappe: Kartendaten, Regeln, Kartenbilder, Preise und Online-Decks von den Diensten, die sie unter „Datenschutz“ einzeln nennt. Für Yu-Gi-Oh!-Preise gehen dabei die Kartennummern deiner Sammlung an db.ygoprodeck.com. Das Laden beim Start lässt sich abschalten; Kartenbilder werden beim ersten Anzeigen geladen.</li>
           <li>Vorleser: siehe 4.8.</li>
           <li>Auftragszentrale: siehe 4.9.</li>
-          <li>Einkaufsplaner: Open Food Facts, OpenStreetMap-Dienste und die Seiten der Händler, siehe 4.10.</li>
+          <li>Einkaufsplaner: Open Food Facts mit seinen Schwesterdatenbanken und Open Prices, Open Library, Wikidata, OpenStreetMap-Dienste und die Seiten der Händler, siehe 4.10.</li>
         </ul>
         <p class="ds-text">Klar Schiff, Command Control und der Archivar sprechen keine fremden Dienste an.</p>
         <h3>4.7 Berechtigungen (Android)</h3>
@@ -132,7 +132,7 @@
           <li>Klar Schiff: Internet; Benachrichtigungen, genaue Weckzeiten, Start nach dem Neustart (damit Erinnerungen erhalten bleiben), Vibration, Wachhalten.</li>
           <li>Command Control: Internet, Netzwerkstatus, Geräte im lokalen Netzwerk (Verbindung zum eigenen PC), Fingerabdruck für die App-Sperre (der Abdruck selbst bleibt bei Android).</li>
           <li>TCG Sammelmappe: Internet, Netzwerkstatus; Kamera zum Einscannen von Karten – ein verkleinertes Foto bleibt in der Scan-Liste, bis du die Karte übernimmst, und kommt bei einem Erkennungsfehler ins Fehlerprotokoll auf dem Gerät (siehe 4.5); ins Internet geht kein Kamerabild; Benachrichtigungen, Vordergrunddienst und Wachhalten für den Deck-Generator im Hintergrund.</li>
-          <li>Einkaufsplaner: Internet, Netzwerkstatus; Kamera nur zum Scannen von Barcodes – erkannt wird auf dem Gerät, Bilder gehen nicht ins Netz. (Bis Fassung 1.4 zusätzlich Speicherzugriff unter Android 8 und 9 für Downloads; ab 1.5.0 nicht mehr.)</li>
+          <li>Einkaufsplaner: Internet, Netzwerkstatus; Kamera nur zum Scannen von Barcodes, auch für das Licht im Scanner – erkannt wird auf dem Gerät, Bilder gehen nicht ins Netz. (Bis Fassung 1.4 zusätzlich Speicherzugriff unter Android 8 und 9 für Downloads; ab 1.5.0 nicht mehr.)</li>
           <li>Vorleser: Internet und Netzwerkstatus; Zugriff auf alle Dateien (für den eigenen Ordner „FINNVELO Vorleser“ und Bücher per USB); Mikrofon nur für „Vorsprechen“ und den Aufnahmemodus; Geräte im lokalen Netzwerk (Abgleich mit dem eigenen PC); Benachrichtigungen und Vordergrunddienste (Wiedergabe, Herunterladen, Abgleich); Wecksperre und Ausnahme von der Akku-Optimierung (Vorlesen bei ausgeschaltetem Bildschirm).</li>
         </ul>
         <h3>4.8 Vorleser: Kopplung, Abgleich und Entdecken</h3>
@@ -157,7 +157,10 @@
         <h3>4.10 Einkaufsplaner: gemeinsame Liste, Barcodes, Märkte und Prospekte</h3>
         <ul class="ds-liste">
           <li>Gemeinsame Liste (nur, wenn du koppelst): Listen, Einträge, Mitglieder und eigene Artikel werden auf dem Gerät verschlüsselt (AES-256-GCM) und über finnveloprogramme.com abgeglichen (Cloudflare, siehe 3.1). Unverschlüsselt sieht der Server die Kanalkennung, den Gerätenamen des Geräts, das zuletzt gespeichert hat, und den Zeitpunkt. Solange die App geöffnet und gekoppelt ist, fragt sie etwa alle acht Sekunden nach einem neuen Stand. Zum Einladen erzeugt die App einen sechsstelligen Code. Ab Fassung 1.5.0 erreicht dieser Code den Server nicht mehr: Die App schickt nur einen daraus langsam abgeleiteten Prüfwert und ein mit dem Code verschlüsseltes Einladungspaket. Beides liegt 15 Minuten auf dem Server, damit das andere Gerät die Einladung abholen kann; einlösen lässt sie sich höchstens fünfmal. Ältere Fassungen schicken den Code selbst mit, ebenso eine 1.5.0, die einer Einladung von einem Gerät mit älterer Fassung beitritt. Einladungen und Abrufzähler führt der Server dabei nur unter Prüfwerten, nicht unter dem Code oder der IP-Adresse selbst. Gegen das Durchprobieren von Codes zählt der Server die Abrufe je IP-Adresse für zehn Minuten. Ein Kanal, der 180 Tage lang nicht geändert wurde, wird automatisch gelöscht.</li>
-          <li>Barcodes und Produktinfos: Die Kamera erkennt Barcodes auf dem Gerät. Nur wenn du „Namen im Netz suchen“ oder „Produktinfos“ wählst, geht der Barcode an Open Food Facts (world.openfoodfacts.org, Frankreich); das Produktbild lädt die App dann von images.openfoodfacts.org.</li>
+          <li>Barcodes und Produktinfos: Die Kamera erkennt Barcodes auf dem Gerät. Nur wenn du Produktinfos nachschlägst – per Scan oder durch Eintippen der Nummer – oder „Namen im Netz suchen“ wählst, geht der Barcode an Open Food Facts (world.openfoodfacts.org, Frankreich). Je nach Produktart geht er zusätzlich an genau eine Schwesterdatenbank desselben Betreibers: Open Beauty Facts, Open Pet Food Facts oder Open Products Facts. Für gemeldete Preise geht der Barcode außerdem an Open Prices (prices.openfoodfacts.org). Produktbilder lädt die App von den Bildservern dieser Datenbanken.</li>
+          <li>Bücher: Ist der Barcode eine ISBN (beginnt mit 978 oder 979), geht die ISBN an Open Library (openlibrary.org, Internet Archive, USA); Titelbilder kommen von covers.openlibrary.org.</li>
+          <li>„Wer steht dahinter?“: An Wikidata (www.wikidata.org, Wikimedia Foundation, USA) geht nur der Marken-, Firmen- oder Verlagsname, nicht der Barcode. Tippst du auf „Was gehört noch zu …?“, geht zusätzlich die Wikidata-Kennung der Firma an query.wikidata.org. Als Absenderkennung schickt die App dabei die Kopfzeile „Api-User-Agent: FINNVELO-Einkaufsplaner/1.7.0 (<a href="mailto:finnveloprogrammwelten@gmail.com" style="overflow-wrap:anywhere;">finnveloprogrammwelten@gmail.com</a>)“ mit – keine Angaben über dich.</li>
+          <li>Alle in den drei Punkten oben genannten Stellen erhalten dabei deine IP-Adresse und den Zeitpunkt. Die letzten 20 nachgeschlagenen Produkte (Barcode, Name, Zeitpunkt) speichert die App nur auf dem Gerät, als Datei in den Optionen; „Verlauf leeren“ löscht sie.</li>
           <li>Märkte in der Nähe (nur, wenn du „Märkte suchen“ wählst): Die Suche nach der Postleitzahl läuft ohne Netz. An die OpenStreetMap-Dienste overpass.kumi.systems, overpass-api.de und overpass.private.coffee gehen der Mittelpunkt dieser Postleitzahl und der gewählte Umkreis. Tippst du auf einen Markt, öffnet sich openstreetmap.org mit seiner Lage.</li>
           <li>Prospekte (nur, wenn du auf einen Händler tippst): Die Seite des Händlers öffnet sich im Prospektfenster der App oder, wenn du das eingestellt hast, im Browser. Dann gelten die Regeln des Händlers: Er erhält deine IP-Adresse und die Kennung des Browsers und kann Cookies und andere Daten setzen, auch von Drittanbietern. Sie bleiben im Prospektfenster gespeichert; Cookies und Zwischenspeicher entfernst du in den Einstellungen mit „Katalogdaten löschen“. Deine Postleitzahl wird dabei nicht übertragen.</li>
         </ul>
@@ -184,7 +187,7 @@
         <h2>9. Impressumsseite</h2>
         <p class="ds-text">Die Impressumsseite wird von Online-Impressum.de (Clear-Media UG) bereitgestellt. Für die Verarbeitung dort gilt deren Datenschutzerklärung: <a href="https://www.online-impressum.de/datenschutzerklaerung/" target="_blank" rel="noopener" style="overflow-wrap:anywhere;">https://www.online-impressum.de/datenschutzerklaerung/</a></p>
       </section>
-      <p class="ds-stand">Stand: 26. November 2026</p>
+      <p class="ds-stand">Stand: 30. November 2026</p>
       <!-- DS-ENDE -->
     </section>
   </main>
