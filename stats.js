@@ -6748,3 +6748,47 @@
     else bauen();
   } catch (e) { /* niemals die Seite blockieren */ }
 })();
+
+/* =====================================================================
+ * Private Seiten (01.12.2026)
+ * ---------------------------------------------------------------------
+ * Manche Adressen gibt es nur im Admin-Modus. Fuer alle anderen liefert
+ * der Server dort die normale 404-Seite, und dieser Baustein tut nichts.
+ * Ist das Admin-Passwort in diesem Tab hinterlegt, fragt er den Server,
+ * ob zu dieser Adresse eine private Seite gehoert, und setzt sie ein.
+ * Welche Seiten es gibt, steht nirgends im oeffentlichen Quelltext.
+ * Im Bearbeiten-Modus bleibt der Inhalt bewusst weg: Der speichert Texte
+ * in die oeffentlich lesbare Ablage, dort darf nichts davon landen.
+ * ===================================================================== */
+(function () {
+  'use strict';
+  try {
+    var marke = document.querySelector('main.page .content-box .label');
+    if (!marke || (marke.textContent || '').trim() !== 'Fehler 404') return;
+    var pw = '';
+    try { pw = sessionStorage.getItem('fv_admin_pw') || ''; } catch (e) {}
+    if (!pw) return;
+    var pfad = (location.pathname || '').toLowerCase().replace(/\.html?$/, '').replace(/\/+$/, '');
+    if (!/^\/[a-z0-9-]{1,40}$/.test(pfad)) return;
+    fetch('/api/privat/seite', {
+      method: 'POST', headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ password: pw, pfad: pfad })
+    }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+      if (!d || !d.ok || !d.html) return;
+      var main = document.querySelector('main.page');
+      if (!main) return;
+      var editAn = false;
+      try { editAn = sessionStorage.getItem('fv_edit') === '1'; } catch (e) {}
+      if (editAn) {
+        marke.textContent = 'Private Seite';
+        var h = main.querySelector('h1');
+        if (h) h.textContent = 'Im Bearbeiten-Modus ausgeblendet';
+        var p = main.querySelector('.content-box p:not(.label)');
+        if (p) p.textContent = 'Diese private Seite erscheint nur, wenn der Bearbeiten-Modus aus ist – so kann nichts davon in die öffentliche Ablage geraten.';
+        return;
+      }
+      main.innerHTML = d.html;
+      document.title = (d.titel || 'Private Seite') + ' · Finnvelo Programmwelten';
+    }).catch(function () {});
+  } catch (e) { /* niemals die Seite blockieren */ }
+})();

@@ -636,6 +636,8 @@
         + '<button type="button" id="weiter">Weiter zur Webseite</button>'
         + '<button type="button" class="fv-neben" id="status">Serverstatus &ouml;ffnen</button>'
 
+        + '<div class="fv-abschnitt" id="privatBereich" hidden></div>'
+
         + '<div class="fv-abschnitt" id="paketBereich">'
         + '  <h2>Passwort-Zur&uuml;cksetzung</h2>'
         + '  <p class="fv-erklaer">Wird geladen …</p>'
@@ -683,6 +685,25 @@
 
       pdfWerkzeug().catch(function () {});   // im Hintergrund vorladen
       paketBereichZeigen();
+      privatBereichZeigen();
+
+      /* Private Seiten (01.12.2026): nur hier verlinkt, sonst nirgends.
+         Sie oeffnen sich im selben Tab, damit das Passwort im Tab bleibt. */
+      function privatBereichZeigen() {
+        fetch('/api/privat/liste', {
+          method: 'POST', headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ password: pw })
+        }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+          if (!d || !d.ok || !d.seiten || !d.seiten.length) return;
+          var b = document.getElementById('privatBereich');
+          b.innerHTML = '<h2>Private Seiten</h2>'
+            + '<p class="fv-erklaer">Nur im Admin-Modus sichtbar; für alle anderen gibt es diese Adressen nicht.</p>'
+            + d.seiten.map(function (s) {
+                return '<p><a href="' + sicher(s.pfad) + '">' + sicher(s.titel) + '</a> <small>(' + sicher(s.pfad) + ')</small></p>';
+              }).join('');
+          b.hidden = false;
+        }).catch(function () {});
+      }
 
       function paketBereichZeigen() {
         var bereich = document.getElementById('paketBereich');

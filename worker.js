@@ -352,6 +352,12 @@ export class Counter extends DurableObject {
     this.sql.exec(
       "CREATE TABLE IF NOT EXISTS apps (slug TEXT PRIMARY KEY, html TEXT NOT NULL, updated INTEGER NOT NULL)"
     );
+    // Private Seiten (01.12.2026): nur im Admin-Modus sichtbar. Bewusst eine
+    // eigene Tabelle und NICHT "content" - die ist ueber GET /api/content
+    // fuer jeden lesbar. Siehe /api/privat/... weiter unten.
+    this.sql.exec(
+      "CREATE TABLE IF NOT EXISTS privatseiten (pfad TEXT PRIMARY KEY, titel TEXT NOT NULL, html TEXT NOT NULL, updated INTEGER NOT NULL)"
+    );
     // Verzeichnis der Kanaele und Fehlerbuch - nur fuer die Aufsicht.
     // Enthaelt KEINE Inhalte, nur Kennzahlen.
     this.sql.exec(
@@ -1969,6 +1975,42 @@ export class Counter extends DurableObject {
           "access-control-allow-origin": "*"
         }
       });
+    }
+
+    /* --- Private Seiten (nur Admin, 01.12.2026) ---------------------------
+     * Wunsch Tatorasa: Programme, die er nicht veroeffentlicht, will er trotzdem
+     * von jedem Rechner ueber die eigene Webseite herunterladen koennen.
+     * Eine solche Seite gibt es nicht als Datei: Ihre Adresse liefert fuer alle
+     * die normale 404-Seite. Nur wenn im Browser das Admin-Passwort hinterlegt
+     * ist, fragt stats.js hier nach dem Inhalt und setzt ihn ein. Die Downloads
+     * selbst liegen in einem privaten GitHub-Repo; die Links gehen nur mit
+     * GitHub-Anmeldung. Ohne Passwort verraet keine Antwort, welche Seiten es gibt. */
+    if (url.pathname.startsWith("/api/privat/") && method === "POST") {
+      let body = {};
+      try { body = await request.json(); } catch (_e) { body = {}; }
+      if (!await adminOk(body)) return json({ error: "unauthorized" }, 401);
+      const pfad = String(body.pfad || "").toLowerCase().trim();
+      const pfadOk = /^\/[a-z0-9-]{1,40}$/.test(pfad);
+      if (url.pathname === "/api/privat/seite") {
+        if (!pfadOk) return json({ ok: false });
+        const r = this.sql.exec("SELECT titel, html FROM privatseiten WHERE pfad = ?", pfad).toArray();
+        if (!r.length) return json({ ok: false });
+        return json({ ok: true, titel: r[0].titel, html: r[0].html });
+      }
+      if (url.pathname === "/api/privat/liste") {
+        const r = this.sql.exec("SELECT pfad, titel FROM privatseiten ORDER BY pfad").toArray();
+        return json({ ok: true, seiten: r.map((x) => ({ pfad: x.pfad, titel: x.titel })) });
+      }
+      if (url.pathname === "/api/privat/setzen") {
+        if (!pfadOk) return json({ error: "bad_pfad" }, 400);
+        const html = String(body.html || "");
+        if (!html) { this.sql.exec("DELETE FROM privatseiten WHERE pfad = ?", pfad); return json({ ok: true, entfernt: true }); }
+        if (html.length > 200000) return json({ error: "zu_gross" }, 400);
+        this.sql.exec("INSERT OR REPLACE INTO privatseiten (pfad, titel, html, updated) VALUES (?, ?, ?, ?)",
+          pfad, clean(body.titel, 120) || pfad, html, Date.now());
+        return json({ ok: true });
+      }
+      return json({ error: "not_found" }, 404);
     }
 
     // --- Inline-Editor: Login-Pruefung (nur Ja/Nein) ---
