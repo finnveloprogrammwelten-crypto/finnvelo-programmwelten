@@ -1951,19 +1951,19 @@ export class Counter extends DurableObject {
         "haus-und-gartenplaner-pc": { schluessel: "FINNVELO-HAUS-UND-GARTENPLANER-PC", versionCode: 0, versionName: "", datei: "", groesse: 0, sha256: "", hinweise: "" },
         /* Command Control Handy-App: vorbelegt mit Fassung 1.0 (versionCode muss exakt zur APK passen:
            groß x 10000 + klein x 100 + kleinst). Ein in der Kachel "Aktualisierung" gespeicherter Eintrag hat Vorrang. */
-        "command-control-android": { schluessel: "FINNVELO-COMMAND-CONTROL-ANDROID", versionCode: 10500, versionName: "1.5.0",
-            apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/CommandControl/FINNVELO-Command-Control-1.5.0.apk",
-            hinweise: "Neu in 1.5.0: Die App aktualisiert sich künftig selbst – ohne Neuinstallation. Dies ist das letzte Update über den Installer. Für den Tasten-Editor am Handy mindestens Finnvelo Command Control 1.4.3 am PC (aktuell 1.5.14)." },
+        "command-control-android": { schluessel: "FINNVELO-COMMAND-CONTROL-ANDROID", versionCode: 10600, versionName: "1.6.0",
+            apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/CommandControl/FINNVELO-Command-Control-1.6.0.apk",
+            hinweise: "Neu in 1.6.0: Controller-Modus – das Handy als Gamepad mit zwei Sticks, Steuerkreuz und Tasten; echtes Vollbild beim Steuern; Bluetooth-Controller am Handy; Umsehen in Spielen; Spieltasten frei belegen; Handy-Tastatur mit Diktat; Bildqualität und Fensterbefehle; alles wird je Programm gemerkt. Für die neuen Funktionen am PC Finnvelo Command Control 1.5.15." },
         /* Command Control PC-Programm (ab 1.5.3): eigener Aufbau mit datei/groesse/sha256 statt apk. Bewusst
            ohne Kachel "Aktualisierung" - deren PC-Kacheln bauen den Eintrag nur aus apk/hinweise neu und
            wuerden groesse und sha256 verlieren. Gepflegt wird der Eintrag direkt in der Datenbank. */
         "command-control-pc": { schluessel: "FINNVELO-COMMAND-CONTROL-PC",
-                                versionCode: 10514,
-                                versionName: "1.5.14",
-                                datei: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/CommandControl/Finnvelo.Command.Control.Setup.1.5.14.exe",
-                                groesse: 378845417,
-                                sha256: "156bb1b8b572cf8d9e9b46b1d016ad74fe9f7c84b516ede8f28ccc15926c1982",
-                                hinweise: "Neu in 1.5.14: Minimierte Programme erscheinen in der Liste „Programm am PC steuern“ und werden beim Steuern zurückgeholt." },
+                                versionCode: 10515,
+                                versionName: "1.5.15",
+                                datei: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/CommandControl/Finnvelo.Command.Control.Setup.1.5.15.exe",
+                                groesse: 378817767,
+                                sha256: "282b711c35315ae20adaaed3059ae7f924c68b78950209ce35d7f846879a6725",
+                                hinweise: "Neu in 1.5.15: Controller-Modus und mehr für „Programm am PC steuern“ (mit Handy-App 1.6.0): Umsehen in Spielen mit echter Mausbewegung, Fenster maximieren/minimieren/schließen, ganze Bildschirme steuern, Bildqualität wählbar, alle Tasten zum Gedrückthalten, Programmsymbole auch für Windows-Apps." },
       };
       const standard = leer[app] || { versionCode: 0, versionName: "", version: "", download: "", hinweis: "" };
       const inhalt = rows.length && rows[0].value ? rows[0].value : JSON.stringify(standard);
