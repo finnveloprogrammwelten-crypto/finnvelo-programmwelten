@@ -152,8 +152,9 @@
           <li>Großhandel (IDS-Connect/OCI): Der Shop des eingetragenen Großhändlers öffnet sich im Programm. Dorthin gehen die Zugangsdaten, beim Senden eines Warenkorbs (nur über IDS-Connect) die Positionen, Bestellnummer und Kommission und bei Lieferung auf die Baustelle die Lieferanschrift. Cookies des Shops, etwa für die Anmeldung, speichert das Programm auf dem PC.</li>
           <li>„Im Netz suchen“ öffnet Google im Browser, mit der Artikelbezeichnung als Suchbegriff.</li>
           <li>Artikelbilder lädt das Programm von der Adresse, die im Katalog oder Warenkorb steht; dabei erhält der Bildserver die IP-Adresse.</li>
+          <li>Artikel aus Webseiten anlegen (ab Fassung 1.5.0): Das Programm ruft die Adresse, die der Anwender eingibt, wie ein Browser auf – auf Wunsch auch die einzelnen Produktseiten für Preis und EAN. Der Betreiber der Seite sieht dabei die IP-Adresse und den Zeitpunkt.</li>
         </ul>
-        <p class="ds-text">Die Texterkennung von Katalogfotos läuft auf dem PC.</p>
+        <p class="ds-text">Die Texterkennung von Katalogfotos, Produktfotos und Datenblättern läuft auf dem PC.</p>
         <h3>4.10 Einkaufsplaner: gemeinsame Liste, Barcodes, Märkte und Prospekte</h3>
         <ul class="ds-liste">
           <li>Gemeinsame Liste (nur, wenn du koppelst): Listen, Einträge, Mitglieder und eigene Artikel werden auf dem Gerät verschlüsselt (AES-256-GCM) und über finnveloprogramme.com abgeglichen (Cloudflare, siehe 3.1). Unverschlüsselt sieht der Server die Kanalkennung, den Gerätenamen des Geräts, das zuletzt gespeichert hat, und den Zeitpunkt. Solange die App geöffnet und gekoppelt ist, fragt sie etwa alle acht Sekunden nach einem neuen Stand. Zum Einladen erzeugt die App einen sechsstelligen Code. Ab Fassung 1.5.0 erreicht dieser Code den Server nicht mehr: Die App schickt nur einen daraus langsam abgeleiteten Prüfwert und ein mit dem Code verschlüsseltes Einladungspaket. Beides liegt 15 Minuten auf dem Server, damit das andere Gerät die Einladung abholen kann; einlösen lässt sie sich höchstens fünfmal. Ältere Fassungen schicken den Code selbst mit, ebenso eine 1.5.0, die einer Einladung von einem Gerät mit älterer Fassung beitritt. Einladungen und Abrufzähler führt der Server dabei nur unter Prüfwerten, nicht unter dem Code oder der IP-Adresse selbst. Gegen das Durchprobieren von Codes zählt der Server die Abrufe je IP-Adresse für zehn Minuten. Ein Kanal, der 180 Tage lang nicht geändert wurde, wird automatisch gelöscht.</li>
@@ -187,7 +188,7 @@
         <h2>9. Impressumsseite</h2>
         <p class="ds-text">Die Impressumsseite wird von Online-Impressum.de (Clear-Media UG) bereitgestellt. Für die Verarbeitung dort gilt deren Datenschutzerklärung: <a href="https://www.online-impressum.de/datenschutzerklaerung/" target="_blank" rel="noopener" style="overflow-wrap:anywhere;">https://www.online-impressum.de/datenschutzerklaerung/</a></p>
       </section>
-      <p class="ds-stand">Stand: 30. November 2026</p>
+      <p class="ds-stand">Stand: 1. Dezember 2026</p>
       <!-- DS-ENDE -->
     </section>
   </main>
