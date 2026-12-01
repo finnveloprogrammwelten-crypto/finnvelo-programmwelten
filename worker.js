@@ -319,7 +319,11 @@ const VERSION_ABLAGEN = {
      (Basiszins, Steuersätze, Fristen), höchstens einmal am Tag abgefragt. Inhalt kommt von der
      Auftragszentrale-Sitzung nach Tatorasas Freigabe und steht in der Datenbank (u0 der Seite
      auftragszentrale-rechtsstand); keine feste Datei im Ordner. */
-  "/auftragszentrale/rechtsstand.json": "auftragszentrale-rechtsstand"
+  "/auftragszentrale/rechtsstand.json": "auftragszentrale-rechtsstand",
+  /* App „FINNVELO Handwerker“ (01.12.2026, ab 0.1.0): Handy-App der Mitarbeiter zur Auftragszentrale. Die App
+     fragt genau diese Adresse ab und prueft den Schluessel FINNVELO-HANDWERKER-ANDROID. Gepflegt direkt in der
+     Datenbank (u0 der Seite auftragszentrale-android); keine feste Datei im Ordner. */
+  "/auftragszentrale/android.json": "auftragszentrale-android"
 };
 
 export class Counter extends DurableObject {
@@ -1909,6 +1913,7 @@ export class Counter extends DurableObject {
         "lesezeit-pc": { schluessel: "FINNVELO-LESEZEIT-PC", versionCode: 0, versionName: "", apk: "", hinweise: "" },
         "auftragszentrale-pc": { schluessel: "FINNVELO-AUFTRAGSZENTRALE-PC", versionCode: 0, versionName: "", datei: "", groesse: 0, sha256: "", hinweise: "" },
         "auftragszentrale-rechtsstand": { format: "finnvelo-rechtsstand", version: 1, programm: "auftragszentrale", stand: "", aenderungen: [] },
+        "auftragszentrale-android": { schluessel: "FINNVELO-HANDWERKER-ANDROID", versionCode: 0, versionName: "", apk: "", hinweise: "" },
         "tourenplaner-android": { schluessel: "FINNVELO-TOURENPLANER-ANDROID", versionCode: 0, versionName: "", apk: "", hinweise: "" },
         "tourenplaner-pc": { schluessel: "FINNVELO-TOURENPLANER-PC", versionCode: 0, versionName: "", apk: "", hinweise: "" },
         /* Vorbelegt mit der gelieferten Fassung, damit die App sofort etwas
