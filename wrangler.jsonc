@@ -49,9 +49,8 @@
       { "name": "TOUREN_KOPPLUNG", "class_name": "TourenKopplung" },
       // Finanzmanager: Geraeteabgleich (finanzapi-modul.js, 27.09.2026)
       { "name": "FINANZ_KANAL", "class_name": "FinanzKanal" },
-      { "name": "FINANZ_KOPPLUNG", "class_name": "FinanzKopplung" },
-      { "name": "VORLESER_KOPPLUNG", "class_name": "VorleserKopplung" },
-      { "name": "VORLESER_TREFF", "class_name": "VorleserTreff" }
+      { "name": "FINANZ_KOPPLUNG", "class_name": "FinanzKopplung" }
+      // Vorleser-Kopplung (VORLESER_KOPPLUNG, VORLESER_TREFF) am 09.12.2026 entfernt, siehe Migration v7
     ]
   },
   "migrations": [
@@ -60,6 +59,8 @@
     { "tag": "v3", "new_sqlite_classes": ["EinkaufSpeicher"] },
     { "tag": "v4", "new_sqlite_classes": ["TourenKanal", "TourenKopplung"] },
     { "tag": "v5", "new_sqlite_classes": ["FinanzKanal", "FinanzKopplung"] },
-    { "tag": "v6", "new_sqlite_classes": ["VorleserKopplung", "VorleserTreff"] }
+    { "tag": "v6", "new_sqlite_classes": ["VorleserKopplung", "VorleserTreff"] },
+    // 09.12.2026: Vorleser-Kopplung entfernt (Wunsch Tatorasa), gespeicherte Kopplungsdaten werden mit geloescht
+    { "tag": "v7", "deleted_classes": ["VorleserKopplung", "VorleserTreff"] }
   ]
 }
