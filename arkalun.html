@@ -3,19 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Finnvelo Arkalun: das Sammelkartenspiel von Finnvelo – kostenlos im Browser, ohne Download und ohne Anmeldung. 1020 gemalte Karten, 30 Hüter, Deckbau und Partien gegen den Computer oder per Einladungslink gegen Freunde.">
+  <meta name="description" content="Finnvelo Arkalun: das Sammelkartenspiel von Finnvelo – kostenlos im Browser, ohne Download und ohne Anmeldung. 2500 gemalte Karten, 42 Hüter, eigenes Gelände, Deckbau und Partien für 2 bis 4 Spieler gegen den Computer oder per Einladungslink mit Freunden.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Finnvelo Programmwelten">
   <meta property="og:locale" content="de_DE">
   <meta property="og:title" content="Finnvelo Arkalun – das Sammelkartenspiel von Finnvelo">
-  <meta property="og:description" content="Kostenloses Sammelkartenspiel im Browser: 1020 gemalte Karten, 30 Hüter, Deckbau und Partien gegen den Computer oder gegen Freunde – ohne Download und ohne Anmeldung.">
+  <meta property="og:description" content="Kostenloses Sammelkartenspiel im Browser: 2500 gemalte Karten, 42 Hüter, Deckbau und Partien für 2 bis 4 Spieler gegen den Computer oder mit Freunden – ohne Download und ohne Anmeldung.">
   <meta property="og:url" content="https://finnveloprogramme.com/arkalun">
   <meta property="og:image" content="https://finnveloprogramme.com/assets/images/teilen/arkalun.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Finnvelo Arkalun – das Sammelkartenspiel von Finnvelo">
-  <meta name="twitter:description" content="Kostenloses Sammelkartenspiel im Browser: 1020 gemalte Karten, 30 Hüter, Deckbau und Partien gegen den Computer oder gegen Freunde – ohne Download und ohne Anmeldung.">
+  <meta name="twitter:description" content="Kostenloses Sammelkartenspiel im Browser: 2500 gemalte Karten, 42 Hüter, Deckbau und Partien für 2 bis 4 Spieler gegen den Computer oder mit Freunden – ohne Download und ohne Anmeldung.">
   <meta name="twitter:image" content="https://finnveloprogramme.com/assets/images/teilen/arkalun.jpg">
   <title>Finnvelo Arkalun – das Sammelkartenspiel von Finnvelo</title>
   <link rel="canonical" href="https://finnveloprogramme.com/arkalun">
@@ -34,7 +34,7 @@
   "gamePlatform": "Webbrowser",
   "operatingSystem": "Web",
   "inLanguage": "de-DE",
-  "description": "Das Sammelkartenspiel von Finnvelo: kostenlos im Browser, ohne Download und ohne Anmeldung. 1020 gemalte Karten, 30 Hüter, Deckbau und Partien gegen den Computer oder per Einladungslink gegen Freunde.",
+  "description": "Das Sammelkartenspiel von Finnvelo: kostenlos im Browser, ohne Download und ohne Anmeldung. 2500 gemalte Karten, 42 Hüter, eigenes Gelände, Deckbau und Partien für 2 bis 4 Spieler gegen den Computer oder per Einladungslink mit Freunden.",
   "isAccessibleForFree": true,
   "offers": {
     "@type": "Offer",
@@ -103,64 +103,102 @@
           <p class="section-kicker">Sammeln · Deckbauen · Spielen</p>
           <h1 id="program-title">Finnvelo Arkalun</h1>
           <span class="status">Vorschau</span>
-          <p class="lead">Arkalun ist das Sammelkartenspiel von Finnvelo – frei erfunden, kostenlos und direkt im Browser spielbar, ohne Download und ohne Anmeldung. Du baust dir aus über tausend gemalten Karten ein Deck, wählst einen Hüter als Anführer und spielst gegen den Computer oder per Einladungslink gegen Freunde.</p>
+          <p class="lead">Arkalun ist das Sammelkartenspiel von Finnvelo – frei erfunden, kostenlos und direkt im Browser spielbar, ohne Download und ohne Anmeldung. Du baust dir aus 2500 gemalten Karten ein Deck, wählst einen Hüter als Anführer und spielst gegen den Computer oder per Einladungslink mit Freunden – im Duell, jeder gegen jeden oder zwei gegen zwei.</p>
           <!-- Eigener Knopf statt „Zum Download“: Arkalun hat keinen Download, es läuft im Browser. -->
           <div class="fv-download-sprung"><a class="button fv-download-sprung__knopf" href="https://arkalun.finnveloprogramme.com/" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> Jetzt spielen</a></div>
         </div>
       </div>
 
       <div class="program-detail__body program-detail__body--archivar">
-        <!-- Aufbau 09.12.2026 nach dem Muster der Lesezeit-Seite. Fakten aus der Übergabe der Arkalun-Sitzung
-             (docs/webseite-uebergabe.md, Regelwerk 2). Neues nur in data-fv-text-extra. -->
+        <!-- Aufbau 09.12.2026 nach dem Muster der Lesezeit-Seite, am 11.12.2026 auf Regelwerk 3 umgestellt. Fakten aus
+             der Übergabe der Arkalun-Sitzung (test-ausgabe/fuer-webseite/texte-regelwerk-3.md, Stand 11.12.2026).
+             Neues nur in data-fv-text-extra. -->
         <section class="program-info-block program-info-block--wide" aria-labelledby="description-title">
           <h2 id="description-title">Beschreibung</h2>
-          <p>Arkalun umfasst 1020 Karten mit eigenen, gemalten Bildern in sechs Elementen und Neutral: Glut (Feuer), Flut (Wasser), Hain (Natur), Schatten (Nacht), Sturm (Luft und Blitz) und Erz (Erde und Metall). Dazu kommen 30 Hüter. Jeder Hüter legt die zwei Elemente deines Decks fest, gibt dir von Anfang an einen Segen und erwacht, sobald du sein Ziel erreichst – dann wird er stärker.</p>
+          <p>Arkalun umfasst 2500 Karten mit eigenen, gemalten Bildern in sieben Elementen und Neutral: Glut (Feuer), Flut (Wasser), Hain (Natur), Schatten (Nacht), Sturm (Luft und Blitz), Erz (Erde und Metall) und Glanz (Licht und Himmel). Dazu kommen 42 Hüter. Jeder Hüter legt die zwei Elemente deines Decks fest, gibt dir von Anfang an einen Segen, erwacht, sobald du sein Ziel erreichst – und bringt sein Gelände mit: ein Heimatfeld wie die Totenfelder oder die Geheiligte Stadt, das deine Monster stärkt und sich mit Karten bis Stufe 3 ausbauen lässt.</p>
           <div data-fv-text-extra>
-            <p>Jeder Spieler startet mit 20 Lebenspunkten und einem Deck aus 60 Karten. In deinem Zug ziehst du eine Karte und legst eine Handkarte verdeckt als Splitter in deine Quelle. Splitter liefern Arkan, die Spielwährung – damit beschwörst du Monster, wirkst Magie und legst verdeckte Fallen. Wer angreift, ist danach erschöpft und kann im Zug des Gegners nicht abfangen. So stellt sich jede Runde die Frage: Druck machen oder bereithalten? Dreizehn Schlüsselwörter sorgen für taktische Tiefe.</p>
-            <p>Decks baust du wie in der FINNVELO TCG Sammelmappe – mit Filtern, Kostenkurve, Regelprüfung und Spielplan. Im Browser wird dabei nichts gespeichert: Deine Decks lädst du als Datei herunter oder teilst sie als Deck-Code. Der Computergegner spielt in vier Stufen von Leicht bis Tödlich und schummelt nicht – er sieht nur, was auch ein Mensch sieht. Gegen Freunde spielst du online über einen Einladungslink mit sechsstelligem Code, ganz ohne Konto.</p>
-            <p>Arkalun läuft auf PC, Tablet und Handy ab 360 Pixel Breite und ist auf Deutsch. Das Spiel wird weiter ausgebaut. In Planung sind unter anderem ein siebtes Element, Bauwerke, Schauplätze und Wetter, Partien mit bis zu vier Spielern, kostenlose Starterdecks für jedes Element und ein Ausbau auf 2500 Karten.</p>
+            <p>Jeder Spieler startet mit 20 Lebenspunkten und einem Deck aus 60 bis 90 Karten. In deinem Zug ziehst du eine Karte und legst eine Handkarte verdeckt als Splitter in deine Quelle. Splitter liefern Arkan, die Spielwährung – damit beschwörst du Monster, wirkst Magie, legst verdeckte Fallen, baust Gebäude (mit Arkan bis Stufe 3 aufwertbar) und legst Landkarten aus, die deiner Spielfeldhälfte ihre Landschaft geben. Jede Runde wechselt das Wetter und stärkt oder schwächt einzelne Elemente. Wer angreift, ist danach erschöpft und kann nicht abfangen. So stellt sich jede Runde die Frage: Druck machen oder bereithalten? Den gegnerischen Spieler selbst greifst du erst an, wenn er keine Monster mehr hat – nur Monster mit Hinterhalt schlüpfen an seiner Kampfreihe vorbei. Jedes Monster hat drei Werte – Angriff, Rüstung und Leben: Rüstung verringert jeden Treffer, den es erleidet, und bleibt dabei erhalten. Sechzehn Schlüsselwörter sorgen für taktische Tiefe.</p>
+            <p>Decks baust du wie in der FINNVELO TCG Sammelmappe – mit Filtern, Kostenkurve, Regelprüfung und Spielplan; für den Anfang gibt es sieben kostenlose Startdecks, eines je Element. Weitere Karten spielst du frei: Jede Partie ab Runde 5 bringt Booster mit zwölf Karten. Im Browser wird dabei nichts gespeichert: Mit deinem Spielerausweis – einem persönlichen Code statt Konto, E-Mail und Passwort – hast du Spitzname, Decks und Sammlung auf jedem Gerät; dein Profil liegt verschlüsselt auf dem Arkalun-Server und ist nur mit diesem Code lesbar. Wer mag, speichert sein Profil stattdessen als Datei oder teilt Decks als Deck-Code.</p>
+            <p>Ein geführtes Tutorial erklärt das Spiel Schritt für Schritt in einer Lernpartie. Der Computergegner spielt in vier Stufen von Leicht bis Tödlich und schummelt nicht – er sieht nur, was auch ein Mensch sieht. Online spielst du über einen Einladungslink mit sechsstelligem Code mit bis zu drei Freunden, freie Plätze füllen Computergegner – ganz ohne Konto. Über „Schnelle Partie“ und die Liste offener Partien findest du auch Mitspieler, die du nicht kennst.</p>
+            <p>Arkalun läuft auf PC, Tablet und Handy ab 360 Pixel Breite und ist auf Deutsch. Auf dem Tablet öffnet Gedrückthalten jede Karte groß, in der Großansicht wischst du von Karte zu Karte. Eigene Musik gibt es für jedes Element, für Sammlung, Warteraum und Tutorial – und ein Spannungsstück, wenn es knapp wird. Musik und Klänge lassen sich jederzeit abschalten.</p>
           </div>
 
           <div class="feature-grid" aria-label="Kernfunktionen von Arkalun">
-            <article><h3>1020 gemalte Karten</h3><p>Sechs Elemente und Neutral, jede Karte mit eigenem Bild – Monster, Magie und Fallen.</p></article>
-            <article><h3>30 Hüter</h3><p>Anführer mit Segen und Erwachen. Sie bestimmen die zwei Elemente deines Decks.</p></article>
-            <article><h3>Deckbau mit Regelprüfung</h3><p>Filter, Kostenkurve und Spielplan wie in der TCG Sammelmappe, Decks als Datei oder Deck-Code.</p></article>
-            <article data-fv-text-extra><h3>Gegen den Computer</h3><p>Vier Stufen von Leicht bis Tödlich, gegen einen der 30 Hüter oder einen zufälligen Gegner.</p></article>
-            <article data-fv-text-extra><h3>Online mit Freunden</h3><p>Einladungslink mit sechsstelligem Code schicken und live gegeneinander spielen – ohne Konto.</p></article>
-            <article data-fv-text-extra><h3>Nichts im Browser gespeichert</h3><p>Das Spiel legt nichts in deinem Browser ab. Decks bleiben als Datei bei dir.</p></article>
+            <article><h3>2500 gemalte Karten</h3><p>Sieben Elemente und Neutral, jede Karte mit eigenem Bild – Monster mit Angriff, Rüstung und Leben, Magie, Fallen, Gebäude und Landkarten.</p></article>
+            <article><h3>42 Hüter mit Gelände</h3><p>Anführer mit Segen, Erwachen und eigenem Heimatfeld. Sie bestimmen die zwei Elemente deines Decks.</p></article>
+            <article><h3>Deckbau mit Regelprüfung</h3><p>Filter, Kostenkurve und Spielplan wie in der TCG Sammelmappe, sieben Startdecks, Decks als Datei oder Deck-Code.</p></article>
+            <article data-fv-text-extra><h3>Gegen den Computer</h3><p>Vier Stufen von Leicht bis Tödlich, im Duell oder mit bis zu drei Computergegnern.</p></article>
+            <article data-fv-text-extra><h3>Online mit Freunden</h3><p>Einladungslink mit sechsstelligem Code: Duell, jeder gegen jeden oder zwei gegen zwei – ohne Konto.</p></article>
+            <article data-fv-text-extra><h3>Spielerausweis statt Konto</h3><p>Ein persönlicher Code statt E-Mail und Passwort: Spitzname, Decks und Sammlung auf jedem Gerät, verschlüsselt und nur mit deinem Code lesbar. Im Browser wird nichts gespeichert.</p></article>
+            <article data-fv-text-extra><h3>Karten freispielen</h3><p>Du startest mit den Karten der sieben Startdecks. Jede Partie ab Runde 5 bringt Booster mit 12 Karten – 3 für einen Sieg, 2 bei einer Niederlage. Doppelte werden zu Funken; Funken gibt es auch fürs Zerlegen, und mit ihnen stellst du gezielt Karten her.</p></article>
+            <article data-fv-text-extra><h3>Wetter, Gebäude, Landkarten</h3><p>Jede Runde neues Wetter, dazu Gebäude bis Stufe 3 und Landkarten, die deiner Spielfeldhälfte ihre Landschaft geben.</p></article>
+            <article data-fv-text-extra><h3>Geführtes Tutorial</h3><p>Eine Lernpartie erklärt das Spiel Schritt für Schritt – direkt von der Startseite aus.</p></article>
           </div>
         </section>
 
         <section class="program-info-block program-info-block--wide" aria-labelledby="surface-title" data-fv-gallery-section>
           <h2 id="surface-title">Oberfläche</h2>
-          <p>Die Ansichten zeigen Arkalun im Browser am PC, Stand Dezember 2026 (Regelwerk 2). Ein Klick auf ein Bild öffnet es groß.</p>
-          <!-- Fotos 09.12.2026: von der Arkalun-Sitzung (01-03, 05, 06) und eigene Aufnahme der Live-Seite /spielen (04). -->
+          <p>Die Ansichten zeigen Arkalun im Browser, Stand Dezember 2026 (Regelwerk 3). Ein Klick auf ein Bild öffnet es groß.</p>
+          <!-- Fotos 11.12.2026 von der Arkalun-Sitzung (fotos-dezember, booster). Das Bild der Spielerausweis-Ausfertigung
+               bewusst nicht: Es zeigt einen vollständigen Code und eine Testadresse. -->
           <div data-fv-text-extra>
-            <h3 class="program-media-gruppe">Im Browser spielen</h3>
+            <h3 class="program-media-gruppe">Sammeln, Deckbauen, Spielen</h3>
             <div class="program-media-grid" aria-label="Ansichten von Arkalun">
               <figure class="program-media-card">
-                <img src="assets/images/oberflaeche/arkalun-01.webp" width="1400" height="900" loading="lazy" alt="Startseite von Arkalun mit dem Schriftzug, einem Fächer aus Karten mit dem Hüter Varka Funkenherz in der Mitte und den Knöpfen Spielen, Sammlung, Deckbau und Regeln">
-                <figcaption><strong>Startseite</strong>Der Kartenfächer zeigt Hüter und Karten; von hier geht es zu Spielen, Sammlung, Deckbau und Regeln.</figcaption>
+                <img src="assets/images/oberflaeche/arkalun-r3-01.webp" width="1400" height="900" loading="lazy" alt="Startseite von Arkalun mit Schriftzug, Kartenfächer und den Knöpfen Spielen, Tutorial, Sammlung, Deckbau und Regeln, oben die Online-Anzeige">
+                <figcaption><strong>Startseite</strong>Der Kartenfächer zeigt Hüter und Karten; von hier geht es zum Tutorial, zu Spielen, Sammlung, Deckbau und Regeln.</figcaption>
               </figure>
               <figure class="program-media-card">
-                <img src="assets/images/oberflaeche/arkalun-02.webp" width="1400" height="900" loading="lazy" alt="Sammlung mit Suchfeld, Filtern und einem Raster aus Glut-Karten mit Kosten, Angriff und Leben">
-                <figcaption><strong>Sammlung</strong>Alle 1020 Karten und 30 Hüter mit Suche, Filtern und Großansicht.</figcaption>
+                <img src="assets/images/oberflaeche/arkalun-r3-02.webp" width="1400" height="900" loading="lazy" alt="Sammlung mit 236 von 2500 Karten, Fortschritt nach Seltenheit, Funken, Knopf Booster öffnen und farbigen Karten im Besitz">
+                <figcaption><strong>Sammlung</strong>Alle 2500 Karten und 42 Hüter – farbig, was du schon besitzt, mit Fortschritt nach Seltenheit, Suche und Filtern.</figcaption>
               </figure>
               <figure class="program-media-card">
-                <img src="assets/images/oberflaeche/arkalun-03.webp" width="1400" height="900" loading="lazy" alt="Deckbau mit Kartenraster links und rechts den Feldern Hüter wählen, Neues Deck, Speichern und Deck-Code kopieren">
-                <figcaption><strong>Deckbau</strong>Hüter wählen, 60 Karten zusammenstellen, als Datei speichern oder als Deck-Code kopieren.</figcaption>
+                <img src="assets/images/oberflaeche/arkalun-r3-03.webp" width="1400" height="900" loading="lazy" alt="Fenster Booster öffnen mit zwölf Karten, neue Karten mit dem Hinweis Neu markiert">
+                <figcaption><strong>Booster öffnen</strong>Zwölf Karten je Booster, neue Karten sind markiert. Doppelte werden zu Funken.</figcaption>
               </figure>
               <figure class="program-media-card">
-                <img src="assets/images/oberflaeche/arkalun-04.webp" width="1400" height="900" loading="lazy" alt="Seite Spielen mit Namensfeld, Deckauswahl, den 30 Hütern als Gegner und den Stufen Leicht, Normal, Schwer und Tödlich">
-                <figcaption><strong>Spielen</strong>Gegen den Computer in vier Stufen oder einen Freund per Einladungslink herausfordern.</figcaption>
+                <img src="assets/images/oberflaeche/arkalun-r3-04.webp" width="1400" height="900" loading="lazy" alt="Deckbau mit Kartenraster links und rechts den Feldern Hüter wählen, Neues Deck, Speichern und Deck-Code kopieren">
+                <figcaption><strong>Deckbau</strong>Hüter wählen, 60 bis 90 Karten zusammenstellen, als Datei speichern oder als Deck-Code kopieren.</figcaption>
               </figure>
               <figure class="program-media-card">
-                <img src="assets/images/oberflaeche/arkalun-05.webp" width="1400" height="900" loading="lazy" alt="Regelseite mit Inhaltsverzeichnis, dem Abschnitt Das Wichtigste in 30 Sekunden und einer Tabelle der Grundbegriffe">
-                <figcaption><strong>Regeln</strong>Das Wichtigste in 30 Sekunden, dazu alle Grundbegriffe und Schlüsselwörter.</figcaption>
+                <img src="assets/images/oberflaeche/arkalun-r3-05.webp" width="1400" height="900" loading="lazy" alt="Seite Spielen mit Startdecks, den Spielformen Duell, Jeder gegen jeden und 2 gegen 2 und den 42 Hütern als Gegner">
+                <figcaption><strong>Spielen</strong>Duell, jeder gegen jeden oder zwei gegen zwei – gegen den Computer oder per Einladungslink.</figcaption>
               </figure>
               <figure class="program-media-card">
-                <img src="assets/images/oberflaeche/arkalun-06.webp" width="1400" height="900" loading="lazy" alt="Laufende Partie gegen den Computer mit den Hütern beider Spieler, Monstern in der Kampfreihe, Handkarten und dem Spielprotokoll rechts">
-                <figcaption><strong>Laufende Partie</strong>Kampf- und Runenreihe, Hüter mit Erwachen-Anzeige und das Spielprotokoll am Rand.</figcaption>
+                <img src="assets/images/oberflaeche/arkalun-r3-06.webp" width="1400" height="900" loading="lazy" alt="Reiter Offene Partien mit dem Knopf Schnelle Partie, der Online-Anzeige und einer wartenden Partie mit dem Spitznamen Sternenwanderer">
+                <figcaption><strong>Offene Partien</strong>Schnelle Partie oder einer offenen Partie beitreten – ohne Chat, nur mit festen Emotes.</figcaption>
+              </figure>
+              <figure class="program-media-card">
+                <img src="assets/images/oberflaeche/arkalun-r3-07.webp" width="1400" height="900" loading="lazy" alt="Laufende Partie im Duell auf den Totenfeldern und den Lavafeldern, Monster mit Angriff, Rüstung und Leben, rechts das Spielprotokoll">
+                <figcaption><strong>Laufende Partie</strong>Jede Hälfte zeigt das Gelände ihres Hüters, Karten im Spiel erscheinen als Hologramme; rechts das Spielprotokoll.</figcaption>
+              </figure>
+              <figure class="program-media-card">
+                <img src="assets/images/oberflaeche/arkalun-r3-08.webp" width="1920" height="1080" loading="lazy" alt="Partie mit vier Spielern, jede Spielfeldhälfte mit eigenem Gelände, ein ausgeschiedener Spieler grau markiert">
+                <figcaption><strong>Partie zu viert</strong>Bis zu vier Spieler, jeder mit eigenem Gelände; wer ausscheidet, ist deutlich markiert.</figcaption>
+              </figure>
+              <figure class="program-media-card">
+                <img src="assets/images/oberflaeche/arkalun-r3-09.webp" width="1400" height="900" loading="lazy" alt="Großansicht der Karte Lohenwacht-Veteranin mit Kosten, Angriff, Rüstung und Leben und der Erklärung der Schlüsselwörter">
+                <figcaption><strong>Großansicht</strong>Jede Karte mit allen Werten, Schlüsselwörtern und der Rüstung im Klartext.</figcaption>
+              </figure>
+              <figure class="program-media-card">
+                <img src="assets/images/oberflaeche/arkalun-r3-10.webp" width="1400" height="900" loading="lazy" alt="Regelseite mit Inhaltsverzeichnis und dem Abschnitt Das Wichtigste in 30 Sekunden">
+                <figcaption><strong>Regeln</strong>Das Wichtigste in 30 Sekunden, dazu Rüstung, Gelände, Wetter, Gebäude, Landkarten und alle Schlüsselwörter.</figcaption>
+              </figure>
+              <figure class="program-media-card">
+                <img src="assets/images/oberflaeche/arkalun-r3-11.webp" width="1400" height="900" loading="lazy" alt="Regelabschnitt Rüstung mit einem Kampfbeispiel zwischen zwei Karten">
+                <figcaption><strong>Rüstung erklärt</strong>Beispiele mit echten Karten zeigen, wie Rüstung im Kampf wirkt.</figcaption>
+              </figure>
+              <figure class="program-media-card">
+                <img src="assets/images/oberflaeche/arkalun-r3-12.webp" width="1024" height="768" loading="lazy" alt="Sammlung auf dem Tablet mit Kartenraster">
+                <figcaption><strong>Auf dem Tablet</strong>Gedrückthalten öffnet jede Karte groß; in der Großansicht wischst du von Karte zu Karte.</figcaption>
+              </figure>
+            </div>
+
+            <h3 class="program-media-gruppe">Am Handy</h3>
+            <div class="program-media-grid program-media-grid--hoch" aria-label="Arkalun am Handy">
+              <figure class="program-media-card">
+                <img src="assets/images/oberflaeche/arkalun-r3-13.webp" width="390" height="844" loading="lazy" alt="Sammlung am Handy mit Fortschritt, Funken, Knopf Booster öffnen und dem Hinweis auf den Spielerausweis">
+                <figcaption><strong>Sammlung am Handy</strong>Fortschritt, Funken und Booster – und der Hinweis, die Sammlung mit einem Spielerausweis zu sichern.</figcaption>
               </figure>
             </div>
           </div>
@@ -169,7 +207,7 @@
 
         <section class="program-info-block program-info-block--wide" aria-labelledby="tutorial-title">
           <h2 id="tutorial-title">Tutorial-Video</h2>
-          <p>Ein Tutorial-Video wird hier ergänzt, sobald es bereitsteht.</p>
+          <p>Ein geführtes Tutorial gibt es direkt im Spiel („Tutorial“ auf der Startseite). Ein Tutorial-Video wird hier ergänzt, sobald es bereitsteht.</p>
         </section>
 
         <section class="program-info-block" aria-labelledby="advantages-title">
@@ -178,23 +216,24 @@
             <li>Kostenlos, ohne Download und ohne Anmeldung – einfach im Browser öffnen.</li>
             <li>Ein frei erfundenes Spiel mit selbst gestalteten Bildern, ohne Lizenzkarten.</li>
             <li>Fairer Computergegner: Er sieht nur, was auch ein Mensch sieht.</li>
-            <li>Keine Werbung, keine Kaufpacks, nichts im Browser gespeichert.</li>
+            <li>Keine Werbung, keine Kaufpacks – Karten spielst du frei, im Browser wird nichts gespeichert.</li>
           </ul>
         </section>
 
         <section class="program-info-block" aria-labelledby="target-title">
           <h2 id="target-title">Zielgruppe</h2>
-          <p>Für alle, die Sammelkartenspiele mögen und ohne Kaufpacks und Konto loslegen wollen – allein gegen den Computer oder mit Freunden über einen Link.</p>
+          <p>Für alle, die Sammelkartenspiele mögen und ohne Kaufpacks und Konto loslegen wollen – allein gegen den Computer, mit Freunden über einen Link oder mit Mitspielern aus der Liste offener Partien.</p>
           <ul class="feature-list feature-list--einspaltig" data-fv-text-extra>
-            <li>Einsteiger finden in den Regeln „Das Wichtigste in 30 Sekunden“ und spielen gegen den Computer auf Leicht.</li>
-            <li>Erfahrene Spieler fordern den Computer auf Schwer oder Tödlich heraus und tüfteln an Decks mit Kostenkurve und Spielplan.</li>
+            <li>Einsteiger starten mit dem geführten Tutorial und spielen dann mit einem Startdeck gegen den Computer auf Leicht.</li>
+            <li>Erfahrene Spieler fordern den Computer auf Schwer oder Tödlich heraus, spielen zu viert und tüfteln an Decks mit Kostenkurve und Spielplan.</li>
             <li>Wer schon mit der FINNVELO TCG Sammelmappe Decks baut, findet sich im Deckbau sofort zurecht.</li>
           </ul>
         </section>
 
         <section class="program-info-block program-info-block--wide" aria-labelledby="privacy-title" data-fv-text-extra>
           <h2 id="privacy-title">Daten und Datenschutz</h2>
-          <p>Partien gegen den Computer laufen vollständig in deinem Browser. Nur bei Online-Partien legt der Server einen Spielraum an; er wird 30 Minuten nach Spielende oder spätestens zwei Stunden nach der letzten Aktivität gelöscht. Das Spiel speichert keine IP-Adressen und legt nichts in deinem Browser ab. Einzelheiten stehen in der <a href="/datenschutz">Datenschutzerklärung</a> unter 3.9.</p>
+          <p>Partien gegen den Computer laufen vollständig in deinem Browser. Für die Online-Anzeige und die Liste offener Partien hält die geöffnete Seite eine Verbindung zum Spielserver – gezählt wird nur die Zahl der Verbindungen, ohne IP-Adresse und ohne Kennung. Spielräume werden 30 Minuten nach Spielende oder spätestens zwei Stunden nach der letzten Aktivität gelöscht.</p>
+          <p>Das Spiel selbst speichert nichts in deinem Browser. Spitzname, Decks, Sammlung und Ton-Einstellungen liegen entweder verschlüsselt in deinem Spielerausweis auf dem Arkalun-Server – lesbar nur mit deinem persönlichen Code, sofort löschbar per Knopf und automatisch gelöscht 400 Tage nach der letzten Nutzung – oder in einer Profil-Datei auf deinem Gerät. Nur Cloudflares Schutz vor Angriffen kann ein technisch notwendiges Sicherheits-Cookie setzen. Einzelheiten stehen in der <a href="/datenschutz">Datenschutzerklärung</a> unter 3.9.</p>
         </section>
 
         <section class="program-info-block program-info-block--wide" aria-labelledby="download-title">
