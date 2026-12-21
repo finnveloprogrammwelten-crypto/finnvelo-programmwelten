@@ -1930,15 +1930,15 @@ export class Counter extends DurableObject {
                        heisst jetzt Lesezeit. */
                     paket: "de.finnvelo.lesetagebuch" },
         /* Lorcana / TCG Sammelmappe: vorbelegt mit der jeweils zuletzt hochgeladenen Fassung (Stand
-           21.12.2026: PC 1.3.44, App 1.2.49). Ein in der Kachel "Aktualisierung"
+           21.12.2026: PC 1.3.45, App 1.2.50). Ein in der Kachel "Aktualisierung"
            gespeicherter Eintrag hat Vorrang. */
-        "lorcana-pc": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10344, versionName: "1.3.44",
-                        apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-Einrichtung-1.3.44.exe",
-                        sha256: "c96cd3e2ff2aa125617eeacbe21d481fa71a1f265a78b491ddb06a45a486d4be",
-                        hinweise: "Neu: Neue Karten und Online-Decks kommen jetzt auch dann von selbst, wenn das Programm tagelang offen bleibt. Online-Decks, die schon Karten eines neuen Sets enthalten, werden vollständig angezeigt, sobald die Kartendaten des Sets da sind." },
-        "lorcana-android": { schluessel: "FINNVELO-LORCANA-ANDROID", versionCode: 10249, versionName: "1.2.49",
-                             apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.2.49.apk",
-                             hinweise: "Neu: Neue Karten und Online-Decks kommen jetzt auch dann von selbst, wenn das Programm tagelang offen bleibt. Online-Decks, die schon Karten eines neuen Sets enthalten, werden vollständig angezeigt, sobald die Kartendaten des Sets da sind." },
+        "lorcana-pc": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10345, versionName: "1.3.45",
+                        apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-Einrichtung-1.3.45.exe",
+                        sha256: "a68923319bd3c6609440fcc96f6b81d656de317387facbb7aa033079fe9eca27",
+                        hinweise: "Neu: Der Deck-Generator versteht 20 Karten richtig, deren Wirkung bisher teilweise falsch umgesetzt war (z. B. Stand Out, Revive, My Adventure Book, Leviathan), und hält beim Testen Karten zurück, die im Deck zusammenspielen. Ein seltener Absturz im Testspiel ist behoben." },
+        "lorcana-android": { schluessel: "FINNVELO-LORCANA-ANDROID", versionCode: 10250, versionName: "1.2.50",
+                             apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.2.50.apk",
+                             hinweise: "Neu: Der Deck-Generator versteht 20 Karten richtig, deren Wirkung bisher teilweise falsch umgesetzt war (z. B. Stand Out, Revive, My Adventure Book, Leviathan), und hält beim Testen Karten zurück, die im Deck zusammenspielen. Ein seltener Absturz im Testspiel ist behoben." },
         /* Mac (Universal-DMG) und Linux/Steam Deck (AppImage): Aufbau wie lorcana-pc, gleicher Schlüssel. */
         "lorcana-mac": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10344, versionName: "1.3.44",
                          apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.44-universal.dmg",
