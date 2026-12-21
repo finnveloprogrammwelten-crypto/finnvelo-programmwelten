@@ -1940,14 +1940,14 @@ export class Counter extends DurableObject {
                              apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.2.50.apk",
                              hinweise: "Neu: Der Deck-Generator versteht 20 Karten richtig, deren Wirkung bisher teilweise falsch umgesetzt war (z. B. Stand Out, Revive, My Adventure Book, Leviathan), und hält beim Testen Karten zurück, die im Deck zusammenspielen. Ein seltener Absturz im Testspiel ist behoben." },
         /* Mac (Universal-DMG) und Linux/Steam Deck (AppImage): Aufbau wie lorcana-pc, gleicher Schlüssel. */
-        "lorcana-mac": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10344, versionName: "1.3.44",
-                         apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.44-universal.dmg",
-                         sha256: "c16dac5dd23fdb4a6b80d23786d01597271fd65c1fc581e8f3f395e92b0bbe6d",
-                         hinweise: "Neu: Neue Karten und Online-Decks kommen jetzt auch dann von selbst, wenn das Programm tagelang offen bleibt. Online-Decks, die schon Karten eines neuen Sets enthalten, werden vollständig angezeigt, sobald die Kartendaten des Sets da sind." },
-        "lorcana-linux": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10344, versionName: "1.3.44",
-                           apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.44-x86_64.AppImage",
-                           sha256: "3f16883bfd7736999c4d49c38aa4bd68b51fde7498010445796096e31384806e",
-                           hinweise: "Neu: Neue Karten und Online-Decks kommen jetzt auch dann von selbst, wenn das Programm tagelang offen bleibt. Online-Decks, die schon Karten eines neuen Sets enthalten, werden vollständig angezeigt, sobald die Kartendaten des Sets da sind." },
+        "lorcana-mac": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10345, versionName: "1.3.45",
+                         apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.45-universal.dmg",
+                         sha256: "ba09abe93cdd78821242cbc0e9d2dae4305f3a491deaa9529d00adfd1dd7a663",
+                         hinweise: "Neu: Der Deck-Generator versteht 20 Karten richtig, deren Wirkung bisher teilweise falsch umgesetzt war (z. B. Stand Out, Revive, My Adventure Book, Leviathan), und hält beim Testen Karten zurück, die im Deck zusammenspielen. Ein seltener Absturz im Testspiel ist behoben." },
+        "lorcana-linux": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10345, versionName: "1.3.45",
+                           apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.45-x86_64.AppImage",
+                           sha256: "9b23277011443aa5954f1b299267c866ccbe1f5163894d4af64f3ede057e34f0",
+                           hinweise: "Neu: Der Deck-Generator versteht 20 Karten richtig, deren Wirkung bisher teilweise falsch umgesetzt war (z. B. Stand Out, Revive, My Adventure Book, Leviathan), und hält beim Testen Karten zurück, die im Deck zusammenspielen. Ein seltener Absturz im Testspiel ist behoben." },
         /* Haus- und Gartenplaner, alte HTML-Datei 1.0.1 (Felder wie dort: version, url, notes): seit 22.11.2026
            Verweis auf das Windows-Programm (Stand 2.0.21). Ein in der Datenbank gespeicherter Eintrag hat Vorrang. */
         "haus-und-gartenplaner": { programm: "FINNVELO-HAUS-UND-GARTENPLANER", version: "2.0.21", versionName: "2.0.21",
