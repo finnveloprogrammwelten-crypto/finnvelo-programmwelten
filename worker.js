@@ -1940,14 +1940,14 @@ export class Counter extends DurableObject {
                              apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.2.48.apk",
                              hinweise: "Neu: „Deck testen“ (aus Meine Decks oder dem Deckbau) springt am Handy direkt in den Reiter „Bauen/Testen“ und zeigt dort, welches Deck gegen wie viele Gegnerdecks getestet wird." },
         /* Mac (Universal-DMG) und Linux/Steam Deck (AppImage): Aufbau wie lorcana-pc, gleicher Schlüssel. */
-        "lorcana-mac": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10342, versionName: "1.3.42",
-                         apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.42-universal.dmg",
-                         sha256: "0f061ffd5e59ed0dd3b68afe0cb4b951914c012fdbe916da906a036345bdf741",
-                         hinweise: "Neu: Der Deck-Generator mischt zwei Spielarten, z. B. Aggro-Midrange – einfach zwei Grundtempi wählen. Er kehrt beim Überarbeiten immer zum besten Deck zurück, statt an einem schwächeren Umbau weiterzubauen, und startet mit dem Wissen aus 105 eigenen Testbauten (im Schnitt gut 3 Prozentpunkte stärkere Decks). Neu: Impressum und Datenschutz in den Einstellungen. Sicherer: Die Scannerseite im Handy-Browser läuft nur noch, solange ihr QR-Code aufgeklappt ist, und lässt nur das Handy mit diesem Code herein. Neue Fassungen werden vor dem Einrichten auf Echtheit geprüft." },
-        "lorcana-linux": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10342, versionName: "1.3.42",
-                           apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.42-x86_64.AppImage",
-                           sha256: "a9e82d0df1c882491746158286e6f6ef7f271dec0d10813892fd4a7e5a7c05bb",
-                           hinweise: "Neu: Der Deck-Generator mischt zwei Spielarten, z. B. Aggro-Midrange – einfach zwei Grundtempi wählen. Er kehrt beim Überarbeiten immer zum besten Deck zurück, statt an einem schwächeren Umbau weiterzubauen, und startet mit dem Wissen aus 105 eigenen Testbauten (im Schnitt gut 3 Prozentpunkte stärkere Decks). Neu: Impressum und Datenschutz in den Einstellungen. Sicherer: Die Scannerseite im Handy-Browser läuft nur noch, solange ihr QR-Code aufgeklappt ist, und lässt nur das Handy mit diesem Code herein. Neue Fassungen werden vor dem Einrichten auf Echtheit geprüft." },
+        "lorcana-mac": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10343, versionName: "1.3.43",
+                         apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.43-universal.dmg",
+                         sha256: "4b28d16fa2a1e3f4e07c5cb8c82d61f9660817772f716b392f931c6ccfc431d9",
+                         hinweise: "Neu: „Deck testen“ (aus Meine Decks oder dem Deckbau) springt am Handy direkt in den Reiter „Bauen/Testen“ und zeigt dort, welches Deck gegen wie viele Gegnerdecks getestet wird." },
+        "lorcana-linux": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10343, versionName: "1.3.43",
+                           apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.43-x86_64.AppImage",
+                           sha256: "631d252651d633c3780f2d594cfdccd93bd198000bfdd7479b27e76639cb612d",
+                           hinweise: "Neu: „Deck testen“ (aus Meine Decks oder dem Deckbau) springt am Handy direkt in den Reiter „Bauen/Testen“ und zeigt dort, welches Deck gegen wie viele Gegnerdecks getestet wird." },
         /* Haus- und Gartenplaner, alte HTML-Datei 1.0.1 (Felder wie dort: version, url, notes): seit 22.11.2026
            Verweis auf das Windows-Programm (Stand 2.0.21). Ein in der Datenbank gespeicherter Eintrag hat Vorrang. */
         "haus-und-gartenplaner": { programm: "FINNVELO-HAUS-UND-GARTENPLANER", version: "2.0.21", versionName: "2.0.21",
