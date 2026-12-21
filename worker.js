@@ -1940,14 +1940,14 @@ export class Counter extends DurableObject {
                              apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.2.49.apk",
                              hinweise: "Neu: Neue Karten und Online-Decks kommen jetzt auch dann von selbst, wenn das Programm tagelang offen bleibt. Online-Decks, die schon Karten eines neuen Sets enthalten, werden vollständig angezeigt, sobald die Kartendaten des Sets da sind." },
         /* Mac (Universal-DMG) und Linux/Steam Deck (AppImage): Aufbau wie lorcana-pc, gleicher Schlüssel. */
-        "lorcana-mac": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10343, versionName: "1.3.43",
-                         apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.43-universal.dmg",
-                         sha256: "4b28d16fa2a1e3f4e07c5cb8c82d61f9660817772f716b392f931c6ccfc431d9",
-                         hinweise: "Neu: „Deck testen“ (aus Meine Decks oder dem Deckbau) springt am Handy direkt in den Reiter „Bauen/Testen“ und zeigt dort, welches Deck gegen wie viele Gegnerdecks getestet wird." },
-        "lorcana-linux": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10343, versionName: "1.3.43",
-                           apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.43-x86_64.AppImage",
-                           sha256: "631d252651d633c3780f2d594cfdccd93bd198000bfdd7479b27e76639cb612d",
-                           hinweise: "Neu: „Deck testen“ (aus Meine Decks oder dem Deckbau) springt am Handy direkt in den Reiter „Bauen/Testen“ und zeigt dort, welches Deck gegen wie viele Gegnerdecks getestet wird." },
+        "lorcana-mac": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10344, versionName: "1.3.44",
+                         apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.44-universal.dmg",
+                         sha256: "c16dac5dd23fdb4a6b80d23786d01597271fd65c1fc581e8f3f395e92b0bbe6d",
+                         hinweise: "Neu: Neue Karten und Online-Decks kommen jetzt auch dann von selbst, wenn das Programm tagelang offen bleibt. Online-Decks, die schon Karten eines neuen Sets enthalten, werden vollständig angezeigt, sobald die Kartendaten des Sets da sind." },
+        "lorcana-linux": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10344, versionName: "1.3.44",
+                           apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.44-x86_64.AppImage",
+                           sha256: "3f16883bfd7736999c4d49c38aa4bd68b51fde7498010445796096e31384806e",
+                           hinweise: "Neu: Neue Karten und Online-Decks kommen jetzt auch dann von selbst, wenn das Programm tagelang offen bleibt. Online-Decks, die schon Karten eines neuen Sets enthalten, werden vollständig angezeigt, sobald die Kartendaten des Sets da sind." },
         /* Haus- und Gartenplaner, alte HTML-Datei 1.0.1 (Felder wie dort: version, url, notes): seit 22.11.2026
            Verweis auf das Windows-Programm (Stand 2.0.21). Ein in der Datenbank gespeicherter Eintrag hat Vorrang. */
         "haus-und-gartenplaner": { programm: "FINNVELO-HAUS-UND-GARTENPLANER", version: "2.0.21", versionName: "2.0.21",
