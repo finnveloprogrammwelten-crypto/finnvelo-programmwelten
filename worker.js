@@ -1940,14 +1940,14 @@ export class Counter extends DurableObject {
                              apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.2.53.apk",
                              hinweise: "Neu: Angekündigte Sets erscheinen schon im Set-Filter der Sammlung und beim Deckbau und werden automatisch geladen, sobald die Karten verfügbar sind. Bei der Kameraerfassung lässt sich das Bild zoomen – am PC mit dem Mausrad, in der App mit zwei Fingern. Korrektur: „Schnell“ im Deck-Generator baut am PC wieder wie bis 1.3.46 – eine Nachmessung hat gezeigt, dass die Umstellung aus 1.3.47 dort schwächere Decks lieferte." },
         /* Mac (Universal-DMG) und Linux/Steam Deck (AppImage): Aufbau wie lorcana-pc, gleicher Schlüssel. */
-        "lorcana-mac": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10347, versionName: "1.3.47",
-                         apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.47-universal.dmg",
-                         sha256: "15df8832afd5fc0874879fbbb779f1431c83c2002a82513f4e20a51e250dcdd0",
-                         hinweise: "Neu: Der Deck-Generator baut mit „Schnell“ stärkere Decks – er prüft Kartentausche jetzt mit der klügeren, vorausschauenden KI (gemessen im Schnitt 4 Prozentpunkte mehr Siegquote, bei Kontroll-Decks über 5). Beim Bauen zeigt eine Prozentanzeige den Fortschritt und die voraussichtliche Restzeit, die sich laufend nachjustiert." },
-        "lorcana-linux": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10347, versionName: "1.3.47",
-                           apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.47-x86_64.AppImage",
-                           sha256: "9f40481eca274cada53a783893a008a09ccc9bc44a4be1a1e4ee5b1f574589b6",
-                           hinweise: "Neu: Der Deck-Generator baut mit „Schnell“ stärkere Decks – er prüft Kartentausche jetzt mit der klügeren, vorausschauenden KI (gemessen im Schnitt 4 Prozentpunkte mehr Siegquote, bei Kontroll-Decks über 5). Beim Bauen zeigt eine Prozentanzeige den Fortschritt und die voraussichtliche Restzeit, die sich laufend nachjustiert." },
+        "lorcana-mac": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10348, versionName: "1.3.48",
+                         apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.48-universal.dmg",
+                         sha256: "5949f9b6a0dea5ec2635e8df8497bac03c8fa7ff0372c9a7f91935a04d205335",
+                         hinweise: "Neu: Angekündigte Sets erscheinen schon im Set-Filter der Sammlung und beim Deckbau und werden automatisch geladen, sobald die Karten verfügbar sind. Bei der Kameraerfassung lässt sich das Bild zoomen – am PC mit dem Mausrad, in der App mit zwei Fingern. Korrektur: „Schnell“ im Deck-Generator baut am PC wieder wie bis 1.3.46 – eine Nachmessung hat gezeigt, dass die Umstellung aus 1.3.47 dort schwächere Decks lieferte." },
+        "lorcana-linux": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10348, versionName: "1.3.48",
+                           apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.48-x86_64.AppImage",
+                           sha256: "f7256413634018eca4b2b55e1ffe233ac3b104daeb8ca80ba758264df398bcaa",
+                           hinweise: "Neu: Angekündigte Sets erscheinen schon im Set-Filter der Sammlung und beim Deckbau und werden automatisch geladen, sobald die Karten verfügbar sind. Bei der Kameraerfassung lässt sich das Bild zoomen – am PC mit dem Mausrad, in der App mit zwei Fingern. Korrektur: „Schnell“ im Deck-Generator baut am PC wieder wie bis 1.3.46 – eine Nachmessung hat gezeigt, dass die Umstellung aus 1.3.47 dort schwächere Decks lieferte." },
         /* Haus- und Gartenplaner, alte HTML-Datei 1.0.1 (Felder wie dort: version, url, notes): seit 22.11.2026
            Verweis auf das Windows-Programm (Stand 2.0.21). Ein in der Datenbank gespeicherter Eintrag hat Vorrang. */
         "haus-und-gartenplaner": { programm: "FINNVELO-HAUS-UND-GARTENPLANER", version: "2.0.21", versionName: "2.0.21",
