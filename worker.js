@@ -1940,14 +1940,14 @@ export class Counter extends DurableObject {
                              apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.2.51.apk",
                              hinweise: "Neu: Mit Grundtempo „Kontrolle“ baut der Deck-Generator echte Kontroll-Decks nach dem Vorbild erfolgreicher Turnierdecks. Bei Kontroll-Decks weist das Ergebnis darauf hin, dass die Testpartien solche Decks unterschätzen." },
         /* Mac (Universal-DMG) und Linux/Steam Deck (AppImage): Aufbau wie lorcana-pc, gleicher Schlüssel. */
-        "lorcana-mac": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10345, versionName: "1.3.45",
-                         apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.45-universal.dmg",
-                         sha256: "ba09abe93cdd78821242cbc0e9d2dae4305f3a491deaa9529d00adfd1dd7a663",
-                         hinweise: "Neu: Der Deck-Generator versteht 20 Karten richtig, deren Wirkung bisher teilweise falsch umgesetzt war (z. B. Stand Out, Revive, My Adventure Book, Leviathan), und hält beim Testen Karten zurück, die im Deck zusammenspielen. Ein seltener Absturz im Testspiel ist behoben." },
-        "lorcana-linux": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10345, versionName: "1.3.45",
-                           apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.45-x86_64.AppImage",
-                           sha256: "9b23277011443aa5954f1b299267c866ccbe1f5163894d4af64f3ede057e34f0",
-                           hinweise: "Neu: Der Deck-Generator versteht 20 Karten richtig, deren Wirkung bisher teilweise falsch umgesetzt war (z. B. Stand Out, Revive, My Adventure Book, Leviathan), und hält beim Testen Karten zurück, die im Deck zusammenspielen. Ein seltener Absturz im Testspiel ist behoben." },
+        "lorcana-mac": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10346, versionName: "1.3.46",
+                         apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.46-universal.dmg",
+                         sha256: "99476f2a3de3274d2e215648936853ebb6ff10c0cacc6eb44dbdfa101107ea7b",
+                         hinweise: "Neu: Mit Grundtempo „Kontrolle“ baut der Deck-Generator echte Kontroll-Decks nach dem Vorbild erfolgreicher Turnierdecks. Bei Kontroll-Decks weist das Ergebnis darauf hin, dass die Testpartien solche Decks unterschätzen." },
+        "lorcana-linux": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10346, versionName: "1.3.46",
+                           apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.46-x86_64.AppImage",
+                           sha256: "0f6eea1321251c3690238be03c4bb886a0b9a103fb3f3152fca3c395344214c4",
+                           hinweise: "Neu: Mit Grundtempo „Kontrolle“ baut der Deck-Generator echte Kontroll-Decks nach dem Vorbild erfolgreicher Turnierdecks. Bei Kontroll-Decks weist das Ergebnis darauf hin, dass die Testpartien solche Decks unterschätzen." },
         /* Haus- und Gartenplaner, alte HTML-Datei 1.0.1 (Felder wie dort: version, url, notes): seit 22.11.2026
            Verweis auf das Windows-Programm (Stand 2.0.21). Ein in der Datenbank gespeicherter Eintrag hat Vorrang. */
         "haus-und-gartenplaner": { programm: "FINNVELO-HAUS-UND-GARTENPLANER", version: "2.0.21", versionName: "2.0.21",
