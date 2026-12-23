@@ -1930,15 +1930,15 @@ export class Counter extends DurableObject {
                        heisst jetzt Lesezeit. */
                     paket: "de.finnvelo.lesetagebuch" },
         /* Lorcana / TCG Sammelmappe: vorbelegt mit der jeweils zuletzt hochgeladenen Fassung (Stand
-           22.12.2026: PC 1.3.48, App 1.2.53). Ein in der Kachel "Aktualisierung"
+           23.12.2026: PC 1.3.49, App 1.2.54). Ein in der Kachel "Aktualisierung"
            gespeicherter Eintrag hat Vorrang. */
-        "lorcana-pc": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10348, versionName: "1.3.48",
-                        apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-Einrichtung-1.3.48.exe",
-                        sha256: "0933aedfddbb69632e07830c7ed78c23fcc1b2127f6bca019c1d7608ef8e64c7",
-                        hinweise: "Neu: Angekündigte Sets erscheinen schon im Set-Filter der Sammlung und beim Deckbau und werden automatisch geladen, sobald die Karten verfügbar sind. Bei der Kameraerfassung lässt sich das Bild zoomen – am PC mit dem Mausrad, in der App mit zwei Fingern. Korrektur: „Schnell“ im Deck-Generator baut am PC wieder wie bis 1.3.46 – eine Nachmessung hat gezeigt, dass die Umstellung aus 1.3.47 dort schwächere Decks lieferte." },
-        "lorcana-android": { schluessel: "FINNVELO-LORCANA-ANDROID", versionCode: 10253, versionName: "1.2.53",
-                             apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.2.53.apk",
-                             hinweise: "Neu: Angekündigte Sets erscheinen schon im Set-Filter der Sammlung und beim Deckbau und werden automatisch geladen, sobald die Karten verfügbar sind. Bei der Kameraerfassung lässt sich das Bild zoomen – am PC mit dem Mausrad, in der App mit zwei Fingern. Korrektur: „Schnell“ im Deck-Generator baut am PC wieder wie bis 1.3.46 – eine Nachmessung hat gezeigt, dass die Umstellung aus 1.3.47 dort schwächere Decks lieferte." },
+        "lorcana-pc": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10349, versionName: "1.3.49",
+                        apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-Einrichtung-1.3.49.exe",
+                        sha256: "4917708cba3a6bb371cbe320f90b4a3f0397e8ed224b4b9ccc47165bd44e4d27",
+                        hinweise: "Neu: Der Deck-Generator spielt jetzt wirklich gegen so viele Gegnerdecks, wie er anzeigt – vorher fielen unbrauchbare Decks heraus und es waren oft nur halb so viele. Läuft auf langsamen Geräten die Zeit ab, nutzt er die schon getesteten Karten, statt beim Grunddeck stehen zu bleiben – am Handy spürbar stärkere Decks. Neue Lorcana-Sets gelten ab dem Turnierdatum der Kartendaten als erlaubt (meist die Vorpremiere)." },
+        "lorcana-android": { schluessel: "FINNVELO-LORCANA-ANDROID", versionCode: 10254, versionName: "1.2.54",
+                             apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.2.54.apk",
+                             hinweise: "Neu: Der Deck-Generator spielt jetzt wirklich gegen so viele Gegnerdecks, wie er anzeigt – vorher fielen unbrauchbare Decks heraus und es waren oft nur halb so viele. Läuft auf langsamen Geräten die Zeit ab, nutzt er die schon getesteten Karten, statt beim Grunddeck stehen zu bleiben – am Handy spürbar stärkere Decks. Neue Lorcana-Sets gelten ab dem Turnierdatum der Kartendaten als erlaubt (meist die Vorpremiere)." },
         /* Mac (Universal-DMG) und Linux/Steam Deck (AppImage): Aufbau wie lorcana-pc, gleicher Schlüssel. */
         "lorcana-mac": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10348, versionName: "1.3.48",
                          apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.48-universal.dmg",
