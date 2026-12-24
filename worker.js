@@ -1930,15 +1930,15 @@ export class Counter extends DurableObject {
                        heisst jetzt Lesezeit. */
                     paket: "de.finnvelo.lesetagebuch" },
         /* Lorcana / TCG Sammelmappe: vorbelegt mit der jeweils zuletzt hochgeladenen Fassung (Stand
-           23.12.2026: PC 1.3.49, App 1.2.54). Ein in der Kachel "Aktualisierung"
+           24.12.2026: PC 1.3.50, App 1.2.55). Ein in der Kachel "Aktualisierung"
            gespeicherter Eintrag hat Vorrang. */
-        "lorcana-pc": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10349, versionName: "1.3.49",
-                        apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-Einrichtung-1.3.49.exe",
-                        sha256: "4917708cba3a6bb371cbe320f90b4a3f0397e8ed224b4b9ccc47165bd44e4d27",
-                        hinweise: "Neu: Der Deck-Generator spielt jetzt wirklich gegen so viele Gegnerdecks, wie er anzeigt – vorher fielen unbrauchbare Decks heraus und es waren oft nur halb so viele. Läuft auf langsamen Geräten die Zeit ab, nutzt er die schon getesteten Karten, statt beim Grunddeck stehen zu bleiben – am Handy spürbar stärkere Decks. Neue Lorcana-Sets gelten ab dem Turnierdatum der Kartendaten als erlaubt (meist die Vorpremiere)." },
-        "lorcana-android": { schluessel: "FINNVELO-LORCANA-ANDROID", versionCode: 10254, versionName: "1.2.54",
-                             apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.2.54.apk",
-                             hinweise: "Neu: Der Deck-Generator spielt jetzt wirklich gegen so viele Gegnerdecks, wie er anzeigt – vorher fielen unbrauchbare Decks heraus und es waren oft nur halb so viele. Läuft auf langsamen Geräten die Zeit ab, nutzt er die schon getesteten Karten, statt beim Grunddeck stehen zu bleiben – am Handy spürbar stärkere Decks. Neue Lorcana-Sets gelten ab dem Turnierdatum der Kartendaten als erlaubt (meist die Vorpremiere)." },
+        "lorcana-pc": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10350, versionName: "1.3.50",
+                        apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-Einrichtung-1.3.50.exe",
+                        sha256: "6cb991730ffc0abb79abfe1b139c58ccbcef8a6156af7cc91305eef7f41058a6",
+                        hinweise: "Neu: Der Deck-Generator versteht viele Karten besser und spielt sie in seinen Testpartien klüger – unter anderem Tigger, Hamm, Pluto, Aurora, Grandmother Willow und das Retro Evolution Device. Am Handy baut „Schnell“ jetzt deutlich stärkere Decks: Es testet schneller und darf bis zu 10 Minuten rechnen; die App erklärt, warum es dort länger dauert als am PC." },
+        "lorcana-android": { schluessel: "FINNVELO-LORCANA-ANDROID", versionCode: 10255, versionName: "1.2.55",
+                             apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.2.55.apk",
+                             hinweise: "Neu: Der Deck-Generator versteht viele Karten besser und spielt sie in seinen Testpartien klüger – unter anderem Tigger, Hamm, Pluto, Aurora, Grandmother Willow und das Retro Evolution Device. Am Handy baut „Schnell“ jetzt deutlich stärkere Decks: Es testet schneller und darf bis zu 10 Minuten rechnen; die App erklärt, warum es dort länger dauert als am PC." },
         /* Mac (Universal-DMG) und Linux/Steam Deck (AppImage): Aufbau wie lorcana-pc, gleicher Schlüssel. */
         "lorcana-mac": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10349, versionName: "1.3.49",
                          apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.49-universal.dmg",
