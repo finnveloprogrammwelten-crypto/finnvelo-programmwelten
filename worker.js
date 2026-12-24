@@ -1963,12 +1963,12 @@ export class Counter extends DurableObject {
            ohne Kachel "Aktualisierung" - deren PC-Kacheln bauen den Eintrag nur aus apk/hinweise neu und
            wuerden groesse und sha256 verlieren. Gepflegt wird der Eintrag direkt in der Datenbank. */
         "command-control-pc": { schluessel: "FINNVELO-COMMAND-CONTROL-PC",
-                                versionCode: 10515,
-                                versionName: "1.5.15",
-                                datei: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/CommandControl/Finnvelo.Command.Control.Setup.1.5.15.exe",
-                                groesse: 378817767,
-                                sha256: "282b711c35315ae20adaaed3059ae7f924c68b78950209ce35d7f846879a6725",
-                                hinweise: "Neu in 1.5.15: Controller-Modus und mehr für „Programm am PC steuern“ (mit Handy-App 1.6.0): Umsehen in Spielen mit echter Mausbewegung, Fenster maximieren/minimieren/schließen, ganze Bildschirme steuern, Bildqualität wählbar, alle Tasten zum Gedrückthalten, Programmsymbole auch für Windows-Apps." },
+                                versionCode: 10516,
+                                versionName: "1.5.16",
+                                datei: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/CommandControl/Finnvelo.Command.Control.Setup.1.5.16.exe",
+                                groesse: 378908293,
+                                sha256: "94b7f4d8667a844699edeb9f06240c5248f5474d973d12e5749552d6211e0008",
+                                hinweise: "Neu in 1.5.16: Schaltest du den PC über die Handy-App aus oder startest ihn neu, meldet sich Windows beim nächsten Start selbst an – einmal einrichten unter Einstellungen → „PC per Handy starten: automatisch anmelden“." },
       };
       const standard = leer[app] || { versionCode: 0, versionName: "", version: "", download: "", hinweis: "" };
       const inhalt = rows.length && rows[0].value ? rows[0].value : JSON.stringify(standard);
