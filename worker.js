@@ -1940,14 +1940,14 @@ export class Counter extends DurableObject {
                              apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.2.56.apk",
                              hinweise: "Kleine Korrektur im Deck-Generator: Der Hinweis, „Gründlich“ baue 4 bis 9 Punkte stärkere Decks als „Schnell“, ist entfernt – er beruhte auf einer alten Messung, die für den heutigen Generator nicht mehr gilt." },
         /* Mac (Universal-DMG) und Linux/Steam Deck (AppImage): Aufbau wie lorcana-pc, gleicher Schlüssel. */
-        "lorcana-mac": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10350, versionName: "1.3.50",
-                         apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.50-universal.dmg",
-                         sha256: "6794eee3e8f44d286ba1dfab8de5a2f43bf7957bc6c13b2f896ce2eeaf67dccf",
-                         hinweise: "Neu: Der Deck-Generator versteht viele Karten besser und spielt sie in seinen Testpartien klüger – unter anderem Tigger, Hamm, Pluto, Aurora, Grandmother Willow und das Retro Evolution Device. Am Handy baut „Schnell“ jetzt deutlich stärkere Decks: Es testet schneller und darf bis zu 10 Minuten rechnen; die App erklärt, warum es dort länger dauert als am PC." },
-        "lorcana-linux": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10350, versionName: "1.3.50",
-                           apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.50-x86_64.AppImage",
-                           sha256: "0d04e1a001e1ee2b6c52e56264f59ab3c77e85906776fde38d85322a663bd1ce",
-                           hinweise: "Neu: Der Deck-Generator versteht viele Karten besser und spielt sie in seinen Testpartien klüger – unter anderem Tigger, Hamm, Pluto, Aurora, Grandmother Willow und das Retro Evolution Device. Am Handy baut „Schnell“ jetzt deutlich stärkere Decks: Es testet schneller und darf bis zu 10 Minuten rechnen; die App erklärt, warum es dort länger dauert als am PC." },
+        "lorcana-mac": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10351, versionName: "1.3.51",
+                         apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.51-universal.dmg",
+                         sha256: "2f9c3d09a8dabeda29c21203b1978a064a5d3a8cc64a220dee05975f4d3367de",
+                         hinweise: "Kleine Korrektur im Deck-Generator: Der Hinweis, „Gründlich“ baue 4 bis 9 Punkte stärkere Decks als „Schnell“, ist entfernt – er beruhte auf einer alten Messung, die für den heutigen Generator nicht mehr gilt." },
+        "lorcana-linux": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10351, versionName: "1.3.51",
+                           apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.51-x86_64.AppImage",
+                           sha256: "5029c9c8d8d048aa1942fd1b2a8c89cd131e0dcb58dcef9fe97590354d2cc383",
+                           hinweise: "Kleine Korrektur im Deck-Generator: Der Hinweis, „Gründlich“ baue 4 bis 9 Punkte stärkere Decks als „Schnell“, ist entfernt – er beruhte auf einer alten Messung, die für den heutigen Generator nicht mehr gilt." },
         /* Haus- und Gartenplaner, alte HTML-Datei 1.0.1 (Felder wie dort: version, url, notes): seit 22.11.2026
            Verweis auf das Windows-Programm (Stand 2.0.21). Ein in der Datenbank gespeicherter Eintrag hat Vorrang. */
         "haus-und-gartenplaner": { programm: "FINNVELO-HAUS-UND-GARTENPLANER", version: "2.0.21", versionName: "2.0.21",
