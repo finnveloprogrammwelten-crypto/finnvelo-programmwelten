@@ -1963,12 +1963,12 @@ export class Counter extends DurableObject {
            ohne Kachel "Aktualisierung" - deren PC-Kacheln bauen den Eintrag nur aus apk/hinweise neu und
            wuerden groesse und sha256 verlieren. Gepflegt wird der Eintrag direkt in der Datenbank. */
         "command-control-pc": { schluessel: "FINNVELO-COMMAND-CONTROL-PC",
-                                versionCode: 10516,
-                                versionName: "1.5.16",
-                                datei: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/CommandControl/Finnvelo.Command.Control.Setup.1.5.16.exe",
-                                groesse: 378908293,
-                                sha256: "94b7f4d8667a844699edeb9f06240c5248f5474d973d12e5749552d6211e0008",
-                                hinweise: "Neu in 1.5.16: Schaltest du den PC über die Handy-App aus oder startest ihn neu, meldet sich Windows beim nächsten Start selbst an – einmal einrichten unter Einstellungen → „PC per Handy starten: automatisch anmelden“." },
+                                versionCode: 10517,
+                                versionName: "1.5.17",
+                                datei: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/CommandControl/Finnvelo.Command.Control.Setup.1.5.17.exe",
+                                groesse: 375993440,
+                                sha256: "9a6bf1eb0d64a598aa5d08a908bb188233c56b93e9808e3eb247da50a452e874",
+                                hinweise: "Neu in 1.5.17: seltener Fehlalarme beim Virenscanner (ohne Code-Verschleierung gebaut) und eine neue Hilfe in den Einstellungen, falls ein Scanner Command Control fälschlich meldet. Funktionen wie 1.5.16 (automatische Anmeldung nach „Aus“/„Neustart“ per Handy)." },
       };
       const standard = leer[app] || { versionCode: 0, versionName: "", version: "", download: "", hinweis: "" };
       const inhalt = rows.length && rows[0].value ? rows[0].value : JSON.stringify(standard);
