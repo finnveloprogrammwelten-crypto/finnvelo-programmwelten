@@ -1963,12 +1963,12 @@ export class Counter extends DurableObject {
            ohne Kachel "Aktualisierung" - deren PC-Kacheln bauen den Eintrag nur aus apk/hinweise neu und
            wuerden groesse und sha256 verlieren. Gepflegt wird der Eintrag direkt in der Datenbank. */
         "command-control-pc": { schluessel: "FINNVELO-COMMAND-CONTROL-PC",
-                                versionCode: 10517,
-                                versionName: "1.5.17",
-                                datei: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/CommandControl/Finnvelo.Command.Control.Setup.1.5.17.exe",
-                                groesse: 375993440,
-                                sha256: "9a6bf1eb0d64a598aa5d08a908bb188233c56b93e9808e3eb247da50a452e874",
-                                hinweise: "Neu in 1.5.17: seltener Fehlalarme beim Virenscanner (ohne Code-Verschleierung gebaut) und eine neue Hilfe in den Einstellungen, falls ein Scanner Command Control fälschlich meldet. Funktionen wie 1.5.16 (automatische Anmeldung nach „Aus“/„Neustart“ per Handy)." },
+                                versionCode: 10518,
+                                versionName: "1.5.18",
+                                datei: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/CommandControl/Finnvelo.Command.Control.Setup.1.5.18.exe",
+                                groesse: 375983933,
+                                sha256: "b9a8748a516055cb80e87d6333a99f4b20d4f812f6af6a10470ff19b9552cdc6",
+                                hinweise: "Neu in 1.5.18: Die automatische Anmeldung nach Herunterfahren per Handy wurde wieder entfernt – dadurch deutlich weniger Fehlalarme bei manchen Virenscannern. Alle übrigen Funktionen (Programm am PC steuern, Maus-Modus, Controller) bleiben wie bisher." },
       };
       const standard = leer[app] || { versionCode: 0, versionName: "", version: "", download: "", hinweis: "" };
       const inhalt = rows.length && rows[0].value ? rows[0].value : JSON.stringify(standard);
