@@ -1940,14 +1940,14 @@ export class Counter extends DurableObject {
                              apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.2.55.apk",
                              hinweise: "Neu: Der Deck-Generator versteht viele Karten besser und spielt sie in seinen Testpartien klüger – unter anderem Tigger, Hamm, Pluto, Aurora, Grandmother Willow und das Retro Evolution Device. Am Handy baut „Schnell“ jetzt deutlich stärkere Decks: Es testet schneller und darf bis zu 10 Minuten rechnen; die App erklärt, warum es dort länger dauert als am PC." },
         /* Mac (Universal-DMG) und Linux/Steam Deck (AppImage): Aufbau wie lorcana-pc, gleicher Schlüssel. */
-        "lorcana-mac": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10349, versionName: "1.3.49",
-                         apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.49-universal.dmg",
-                         sha256: "d600e36056d92a241555180a900a18c7335a6a592439fbc41aafcb015e17b9d0",
-                         hinweise: "Neu: Der Deck-Generator spielt jetzt wirklich gegen so viele Gegnerdecks, wie er anzeigt – vorher fielen unbrauchbare Decks heraus und es waren oft nur halb so viele. Läuft auf langsamen Geräten die Zeit ab, nutzt er die schon getesteten Karten, statt beim Grunddeck stehen zu bleiben – am Handy spürbar stärkere Decks. Neue Lorcana-Sets gelten ab dem Turnierdatum der Kartendaten als erlaubt (meist die Vorpremiere)." },
-        "lorcana-linux": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10349, versionName: "1.3.49",
-                           apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.49-x86_64.AppImage",
-                           sha256: "503014fe024e8b146f8c65b2fff51608be6d9d5b531cb60517c059352cb086c5",
-                           hinweise: "Neu: Der Deck-Generator spielt jetzt wirklich gegen so viele Gegnerdecks, wie er anzeigt – vorher fielen unbrauchbare Decks heraus und es waren oft nur halb so viele. Läuft auf langsamen Geräten die Zeit ab, nutzt er die schon getesteten Karten, statt beim Grunddeck stehen zu bleiben – am Handy spürbar stärkere Decks. Neue Lorcana-Sets gelten ab dem Turnierdatum der Kartendaten als erlaubt (meist die Vorpremiere)." },
+        "lorcana-mac": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10350, versionName: "1.3.50",
+                         apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.50-universal.dmg",
+                         sha256: "6794eee3e8f44d286ba1dfab8de5a2f43bf7957bc6c13b2f896ce2eeaf67dccf",
+                         hinweise: "Neu: Der Deck-Generator versteht viele Karten besser und spielt sie in seinen Testpartien klüger – unter anderem Tigger, Hamm, Pluto, Aurora, Grandmother Willow und das Retro Evolution Device. Am Handy baut „Schnell“ jetzt deutlich stärkere Decks: Es testet schneller und darf bis zu 10 Minuten rechnen; die App erklärt, warum es dort länger dauert als am PC." },
+        "lorcana-linux": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10350, versionName: "1.3.50",
+                           apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.50-x86_64.AppImage",
+                           sha256: "0d04e1a001e1ee2b6c52e56264f59ab3c77e85906776fde38d85322a663bd1ce",
+                           hinweise: "Neu: Der Deck-Generator versteht viele Karten besser und spielt sie in seinen Testpartien klüger – unter anderem Tigger, Hamm, Pluto, Aurora, Grandmother Willow und das Retro Evolution Device. Am Handy baut „Schnell“ jetzt deutlich stärkere Decks: Es testet schneller und darf bis zu 10 Minuten rechnen; die App erklärt, warum es dort länger dauert als am PC." },
         /* Haus- und Gartenplaner, alte HTML-Datei 1.0.1 (Felder wie dort: version, url, notes): seit 22.11.2026
            Verweis auf das Windows-Programm (Stand 2.0.21). Ein in der Datenbank gespeicherter Eintrag hat Vorrang. */
         "haus-und-gartenplaner": { programm: "FINNVELO-HAUS-UND-GARTENPLANER", version: "2.0.21", versionName: "2.0.21",
