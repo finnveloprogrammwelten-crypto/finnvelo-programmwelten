@@ -220,7 +220,9 @@ export class FinanzKanal {
  * Kurzzeit-Ablage fuer die Kopplung - wie beim Tourenplaner. Hier liegt der
  * Kanalschluessel, verpackt mit einem aus dem kurzen Code abgeleiteten
  * Schluessel. 20 Minuten gueltig, hoechstens 10 Abrufe; das neue Geraet
- * loescht ihn nach dem Entpacken.
+ * loescht ihn nach dem Entpacken. Holt ihn niemand ab, loescht ihn der
+ * Wecker nach Ablauf (25.12.2026) - vorher blieb er liegen, bis jemand
+ * nach Ablauf noch einmal fragte.
  */
 export class FinanzKopplung {
   constructor(state) { this.state = state; }
@@ -230,6 +232,7 @@ export class FinanzKopplung {
       const k = await req.json();
       if (typeof k.blob !== "string" || k.blob.length > 4000) return antwort({ fehler: "ungültig" }, 400);
       await this.state.storage.put("paket", { blob: k.blob, ablauf: jetzt + 20 * 60 * 1000, versuche: 0 });
+      await this.state.storage.setAlarm(jetzt + 20 * 60 * 1000);
       return antwort({ ok: true, ablauf: jetzt + 20 * 60 * 1000 });
     }
     if (req.method === "GET") {
@@ -244,6 +247,7 @@ export class FinanzKopplung {
     if (req.method === "DELETE") { await this.state.storage.deleteAll(); return antwort({ ok: true }); }
     return antwort({ fehler: "unbekannt" }, 404);
   }
+  async alarm() { await this.state.storage.deleteAll(); }
 }
 
 export async function behandleFinanzapi(req, env) {
