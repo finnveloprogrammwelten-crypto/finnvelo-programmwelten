@@ -1968,12 +1968,14 @@ export class Counter extends DurableObject {
            ohne Kachel "Aktualisierung" - deren PC-Kacheln bauen den Eintrag nur aus apk/hinweise neu und
            wuerden groesse und sha256 verlieren. Gepflegt wird der Eintrag direkt in der Datenbank. */
         "command-control-pc": { schluessel: "FINNVELO-COMMAND-CONTROL-PC",
-                                versionCode: 10518,
-                                versionName: "1.5.18",
-                                datei: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/CommandControl/Finnvelo.Command.Control.Setup.1.5.18.exe",
-                                groesse: 375983933,
-                                sha256: "b9a8748a516055cb80e87d6333a99f4b20d4f812f6af6a10470ff19b9552cdc6",
-                                hinweise: "Neu in 1.5.18: Die automatische Anmeldung nach Herunterfahren per Handy wurde wieder entfernt – dadurch deutlich weniger Fehlalarme bei manchen Virenscannern. Alle übrigen Funktionen (Programm am PC steuern, Maus-Modus, Controller) bleiben wie bisher." },
+                                versionCode: 10519,
+                                versionName: "1.5.19",
+                                datei: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/CommandControl/Finnvelo.Command.Control.Setup.1.5.19.exe",
+                                groesse: 375982959,
+                                sha256: "7e03bf5c6a3aa414178b7a8de011806eec638cac4be6f9bbc530eb4a89bc4e42",
+                                hinweise: "Neu in 1.5.19: Der Autostart bleibt jetzt auch nach Updates erhalten – nach einem Update richtet sich Command Control wieder selbst in den Windows-Autostart ein, wenn er in den Einstellungen an ist.",
+                                /* seit 1.5.19 unterschrieben (Ed25519, CC-Sitzung) - nie von Hand ändern */
+                                signatur: "mHTNcuFP/s40O+75qs4j9hVUosZp/0onj8RzrVh2XeZBmh7LIgqh6vRCZiRAy82yqy6ko9XrwBc2o4RY8lZVDw==" },
       };
       const standard = leer[app] || { versionCode: 0, versionName: "", version: "", download: "", hinweis: "" };
       const inhalt = rows.length && rows[0].value ? rows[0].value : JSON.stringify(standard);
