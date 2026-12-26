@@ -319,6 +319,11 @@ const VERSION_ABLAGEN = {
      den Schluessel FINNVELO-ARKALUN-PC, laedt "apk" (GitHub-Release) und vergleicht sha256. Gepflegt in der
      Datenbank (u0 der Seite arkalun-pc). Die Store-Fassung fragt hier nicht. */
   "/arkalun/pc.json": "arkalun-pc",
+  /* Systemwart (26.12.2026, ab 1.1.0 mit Selbst-Update und Unterschrift): bisher nur über die Admin-Kachel
+     „Aktualisierung“ (systemwart-pc u1, Verzeichnis system v0) erreichbar. Die Kachel baut die Datei nur aus
+     apk/hinweise neu und würde schluessel/groesse/sha256/signatur verlieren - deshalb feste Adresse wie bei
+     Command Control, Kachel abgeschaltet (Tatorasa direkt, 26.12.). Gepflegt nur als fertig unterschriebene pc.json. */
+  "/systemwart/pc.json": "systemwart-pc",
   /* Rechtsstand-Dienst der Auftragszentrale (22.11.2026, ab 1.3.0): Liste mit Änderungen von Gesetzeswerten
      (Basiszins, Steuersätze, Fristen), höchstens einmal am Tag abgefragt. Inhalt kommt von der
      Auftragszentrale-Sitzung nach Tatorasas Freigabe und steht in der Datenbank (u0 der Seite
@@ -1917,6 +1922,7 @@ export class Counter extends DurableObject {
         "lesezeit-pc": { schluessel: "FINNVELO-LESEZEIT-PC", versionCode: 0, versionName: "", apk: "", hinweise: "" },
         "auftragszentrale-pc": { schluessel: "FINNVELO-AUFTRAGSZENTRALE-PC", versionCode: 0, versionName: "", datei: "", groesse: 0, sha256: "", hinweise: "" },
         "arkalun-pc": { schluessel: "FINNVELO-ARKALUN-PC", versionCode: 0, versionName: "", apk: "", sha256: "", hinweise: "" },
+        "systemwart-pc": { schluessel: "FINNVELO-SYSTEMWART-PC", versionCode: 0, versionName: "", datei: "", groesse: 0, sha256: "", hinweise: "" },
         "auftragszentrale-rechtsstand": { format: "finnvelo-rechtsstand", version: 1, programm: "auftragszentrale", stand: "", aenderungen: [] },
         "auftragszentrale-android": { schluessel: "FINNVELO-HANDWERKER-ANDROID", versionCode: 0, versionName: "", apk: "", hinweise: "" },
         "tourenplaner-android": { schluessel: "FINNVELO-TOURENPLANER-ANDROID", versionCode: 0, versionName: "", apk: "", hinweise: "" },
