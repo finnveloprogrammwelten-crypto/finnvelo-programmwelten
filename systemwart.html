@@ -102,8 +102,8 @@
           <p class="section-kicker">Prüfen · Bereinigen · Beschleunigen</p>
           <h1 id="program-title">Finnvelo Systemwart</h1>
           <!-- Status-Schild: fuer "in Arbeit" die naechste Zeile drinlassen, sonst loeschen -->
-          <span class="status">In Entwicklung</span>
-          <p class="lead">Ein Allround-Werkzeug für Windows: Altlasten aufspüren und entfernen, Autostart und Dienste zähmen, Treiber prüfen, Temperaturen und Auslastung im Blick behalten. Vor jedem Eingriff legt das Programm einen Wiederherstellungspunkt an.</p>
+          <span class="status">Vollversion</span>
+          <p class="lead">Ein Allround-Werkzeug für Windows: Altlasten aufspüren und entfernen, Autostart und Dienste zähmen, Treiber prüfen, Temperaturen, Lüfter und Auslastung im Blick behalten. Vor jedem Eingriff ohne eigenen Rückweg legt das Programm einen Wiederherstellungspunkt an.</p>
         </div>
       </div>
 
@@ -114,10 +114,12 @@
           <h2 id="description-title">Beschreibung</h2>
           <p>Der Systemwart sammelt an einer Stelle, wofür man sonst ein halbes Dutzend Einzelwerkzeuge braucht. Er liest die verbaute Hardware aus, zeigt alle Laufwerke mit ihrem freien Platz und Gesundheitszustand, findet die größten Ordner und Dateien und räumt temporäre Ablagen, Zwischenspeicher und Reste alter Windows-Aktualisierungen weg.</p>
           <p>Darüber hinaus lassen sich Autostart-Einträge, Dienste, geplante Aufgaben und installierte Programme durchsehen und einzeln abschalten oder entfernen. Jeder Eingriff landet mit dem Zustand davor im Änderungsprotokoll; Autostart und Leistungseinstellungen lassen sich dort einzeln zurücknehmen. Vor Eingriffen ohne eigenen Rückweg – Löschen, Deinstallieren, Treiber, Dienste – verlangt der Systemwart einen Wiederherstellungspunkt von heute.</p>
-          <p>Treiber werden über die Aktualisierungsschnittstelle von Windows geprüft. Herstellerseiten werden nur verlinkt, nie im Hintergrund angezapft – so bleibt nachvollziehbar, woher eine Datei stammt.</p>
+          <p>Treiber sucht der Systemwart über Windows Update und den Microsoft-Update-Katalog, bei passender Hardware auch bei ASUS, MSI, AMD und NVIDIA – von selbst höchstens einmal am Tag und abschaltbar. Eingespielt wird nur auf Klick, vorher abgesichert.</p>
           <div data-fv-text-extra>
-            <p>Das Programm ist in fünf Bereiche gegliedert. <strong>Prüfen</strong> zeigt die Übersicht, eine Startanalyse mit den Bremsern beim Hochfahren, die Auslastung live, den Befund, die Stabilität mit Abstürzen und einen Verlauf. <strong>Hardware</strong> liest Prozessor, Arbeitsspeicher, Grafik, Datenträger und System aus. <strong>Aufräumen</strong> umfasst Wartung, Altlasten, Autostart, Dienste, Aufgabenplanung, Programme und Speicherfresser. <strong>Erneuern</strong> kümmert sich um Treiber, Mainboard und Leistung, <strong>Absichern</strong> um Wiederherstellungspunkte und das Änderungsprotokoll.</p>
+            <p><strong>Neu in 1.4:</strong> Der Systemwart steuert auf Wunsch die Lüfter. Jeder Anschluss wird zuerst in einem kurzen Prüflauf vermessen; geregelt wird nur, was diesen Prüflauf bestanden hat – mit Automatik in drei Profilen oder festem Wert. Pumpen einer Wasserkühlung regelt er nie. Ob die Steuerung geht, hängt vom Mainboard ab. Der <strong>Temperaturwächter</strong> bremst den Prozessor über den Energieplan, sobald er eine einstellbare Grenze erreicht (Boost aus, dann weniger Höchstleistung), und gibt ihn wieder frei, wenn er abgekühlt ist; die ursprünglichen Werte stellt er genau wieder her. Für eine feste Grenze im BIOS gibt es eine druckbare Anleitung. Das <strong>Audio-Center</strong> zeigt alle Audiogeräte mit Lautstärke, Stumm und Standardgerät.</p>
+            <p>Das Programm ist in fünf Bereiche gegliedert. <strong>Prüfen</strong> zeigt die Übersicht, eine Startanalyse mit den Bremsern beim Hochfahren, die Auslastung live, den Befund, die Stabilität mit Abstürzen und einen Verlauf. <strong>Hardware</strong> liest Prozessor, Arbeitsspeicher, Grafik, Datenträger, System, Lüfter und Audio aus. <strong>Aufräumen</strong> umfasst Wartung, Altlasten, Autostart, Dienste, Aufgabenplanung, Programme und Speicherfresser. <strong>Erneuern</strong> kümmert sich um Treiber, Mainboard und Leistung, <strong>Absichern</strong> um Wiederherstellungspunkte und das Änderungsprotokoll.</p>
             <p>Die Wartung führt auf Knopfdruck durch fünf Schritte: absichern, unbedenkliche Altlasten entfernen, bei Microsoft nach Treiber-Updates suchen, den Komponentenspeicher prüfen und Stabilität und Befund neu einlesen. Der Systemwart räumt nie von selbst auf – er erinnert nur, ab Werk alle 30 Tage.</p>
+            <p>Auf Wunsch startet der Systemwart mit Windows und zeigt ein kleines, immer oben liegendes Überwachungsfenster: Prozessor, Grafikkarte, Arbeits- und Grafikspeicher je mit den größten Verbrauchern, dazu Temperaturen, Stromverbrauch und Lüfter. Ein großer Knopf oben in der Seitenleiste schiebt das Hauptprogramm jederzeit in dieses kleine Fenster.</p>
             <p>Systemkritische Dienste und Einträge stehen auf einer Schutzliste und werden gar nicht erst angeboten. Temperaturen, Lüfter und Takt liest eine mitgelieferte Sensorbibliothek; für Prozessor, Mainboard und Speicherriegel lässt sich auf Wunsch der quelloffene Sensortreiber PawnIO einrichten, dessen Prüfsumme und Signatur das Programm vorher kontrolliert.</p>
           </div>
 
@@ -130,54 +132,81 @@
             <article><h3>Auslastung live</h3><p>Prozessor, Arbeitsspeicher, Datenträger, Grafik und Netz in Echtzeit, dazu Temperaturen, Lüfter, Takt und die hungrigsten Programme.</p></article>
             <article data-fv-text-extra><h3>Wartung auf Knopfdruck</h3><p>Fünf Schritte vom Wiederherstellungspunkt bis zum neuen Befund – mit Erinnerung, aber nie von selbst.</p></article>
             <article data-fv-text-extra><h3>Befund</h3><p>Fasst zusammen, was kritisch ist, was Beachtung verdient und welche Hinweise es gibt – jede Zeile führt zur passenden Seite.</p></article>
-            <article data-fv-text-extra><h3>Treiber aus seriöser Quelle</h3><p>Suche und Installation über Microsoft Update; Herstellerseiten nur als Link. Reste des anfälligen Treibers WinRing0 lassen sich entfernen.</p></article>
+            <article data-fv-text-extra><h3>Treiber aus seriöser Quelle</h3><p>Windows Update, Microsoft-Update-Katalog und – je nach Ausstattung – ASUS, MSI, AMD und NVIDIA. Eingespielt wird nur auf Klick. Reste des anfälligen Treibers WinRing0 lassen sich entfernen.</p></article>
             <article data-fv-text-extra><h3>Sicherung</h3><p>Computerschutz prüfen und einschalten, Wiederherstellungspunkte setzen – auf Wunsch automatisch beim Start.</p></article>
             <article data-fv-text-extra><h3>Änderungsprotokoll</h3><p>Jeder Eingriff mit Zeitpunkt, Ziel und Zustand davor – die Grundlage fürs Zurücknehmen.</p></article>
             <article data-fv-text-extra><h3>Erklärungen eingebaut</h3><p>Zu jedem Messwert steht direkt daneben, was er bedeutet – samt Gerätefehlercodes und Stopcodes.</p></article>
+            <article data-fv-text-extra><h3>Lüftersteuerung</h3><p>Prüflauf je Anschluss, dann Automatik oder fester Wert; Pumpen sind gesperrt, „Alles zurück an das BIOS“ ist nie gesperrt.</p></article>
+            <article data-fv-text-extra><h3>Temperaturwächter</h3><p>Bremst den Prozessor ab einer einstellbaren Grenze über den Energieplan und gibt ihn wieder frei.</p></article>
+            <article data-fv-text-extra><h3>Audio-Center</h3><p>Alle Audiogeräte mit Lautstärke, Stumm und Standardgerät auf einen Blick.</p></article>
+            <article data-fv-text-extra><h3>Überwachungsfenster</h3><p>Klein, immer oben, mit Windows startbar: Last, Temperaturen, Strom und die größten Verbraucher je Bauteil.</p></article>
+            <article data-fv-text-extra><h3>Aktualisiert sich selbst</h3><p>Nur Fassungen mit der Unterschrift des Herstellers; eingespielt wird auf Knopfdruck.</p></article>
           </div>
         </section>
 
         <section class="program-info-block program-info-block--wide" aria-labelledby="surface-title" data-fv-gallery-section>
           <h2 id="surface-title">Oberfläche</h2>
-          <p>Die folgenden Ansichten zeigen den Finnvelo Systemwart 1.0.0 auf einem Beispielrechner – ausschließlich Seiten ohne Messwerte eines echten Systems. Ein Klick auf ein Bild öffnet es groß.</p>
-          <!-- Fotos 06.11.2026: Oberflaeche mit neutralen Beispielwerten und den Werkseinstellungen, keine echten Systemdaten. -->
+          <p>Die folgenden Ansichten zeigen den Finnvelo Systemwart 1.4.2 auf einem Beispielrechner – mit neutralen Beispielwerten, keine Messwerte eines echten Systems. Ein Klick auf ein Bild öffnet es groß.</p>
+          <!-- Fotos 27.12.2026 (Systemwart-Sitzung): echte Oberflaeche 1.4.2 mit einem Ersatz-Hauptprozess und neutralen Werten (BEISPIEL-PC, Benutzer „Beispiel“), vom echten Rechner nichts abgefragt; alle 13 angesehen. -->
           <div data-fv-text-extra>
+            <h3 class="program-media-gruppe">Neu in 1.4: Lüfter, Wächter, Audio, Überwachung</h3>
+            <div class="program-media-grid" aria-label="Neu in 1.4: Lüfter, Wächter, Audio, Überwachung">
+              <figure class="program-media-card">
+                <img src="assets/images/oberflaeche/systemwart-142-05.webp" width="1280" height="800" loading="lazy" alt="Seite Lüfter mit Prozessortemperatur und Temperaturwächter im Zustand bereit">
+                <figcaption><strong>Temperaturwächter</strong>Prozessortemperatur live und darunter der Wächter: Grenze einstellbar, greift ab 90 °C ein.</figcaption>
+              </figure>
+              <figure class="program-media-card">
+                <img src="assets/images/oberflaeche/systemwart-142-06.webp" width="1280" height="800" loading="lazy" alt="Temperaturwächter in Stufe 1 von 3, Boost aus">
+                <figcaption><strong>Wächter bremst</strong>Erreicht der Prozessor die Grenze, schaltet der Wächter den Boost ab und gibt ihn wieder frei, wenn er abgekühlt ist.</figcaption>
+              </figure>
+              <figure class="program-media-card">
+                <img src="assets/images/oberflaeche/systemwart-142-07.webp" width="1280" height="800" loading="lazy" alt="Lüfteranschlüsse mit zwei geregelten Lüftern, einem ungeprüften und der gesperrten Pumpe">
+                <figcaption><strong>Lüftersteuerung</strong>Geprüfte Lüfter regelt der Systemwart per Automatik; die Pumpe ist gesperrt, „Alles zurück an das BIOS“ ist nie gesperrt.</figcaption>
+              </figure>
+              <figure class="program-media-card">
+                <img src="assets/images/oberflaeche/systemwart-142-08.webp" width="1280" height="800" loading="lazy" alt="Audio-Center mit drei Wiedergabe- und zwei Aufnahmegeräten">
+                <figcaption><strong>Audio-Center</strong>Alle Audiogeräte mit Lautstärke, Stumm und Standardgerät.</figcaption>
+              </figure>
+              <figure class="program-media-card">
+                <img src="assets/images/oberflaeche/systemwart-142-13.webp" width="1280" height="800" loading="lazy" alt="Kleines Überwachungsfenster mit Auslastung, Temperaturen und größten Verbrauchern">
+                <figcaption><strong>Überwachungsfenster</strong>Klein und immer oben: Prozessor, Grafikkarte, Arbeits- und Grafikspeicher mit den größten Verbrauchern, Wächter und Lüfter.</figcaption>
+              </figure>
+            </div>
             <h3 class="program-media-gruppe">Pflegen und Absichern</h3>
             <div class="program-media-grid" aria-label="Pflegen und Absichern">
               <figure class="program-media-card">
-                <img src="assets/images/oberflaeche/systemwart-01.webp" width="1280" height="800" loading="lazy" alt="Seite Wartung mit Stand, Erinnerung alle 30 Tage und den fünf Schritten des Ablaufs">
-                <figcaption><strong>Wartung</strong>Letzte Wartung, Erinnerung und die fünf Schritte vom Wiederherstellungspunkt bis zum neuen Befund.</figcaption>
+                <img src="assets/images/oberflaeche/systemwart-142-01.webp" width="1280" height="800" loading="lazy" alt="Seite Wartung mit Stand und Ablauf">
+                <figcaption><strong>Wartung</strong>Letzte Wartung, Erinnerung und die fünf Schritte – oben links der große Knopf ins Überwachungsfenster.</figcaption>
               </figure>
               <figure class="program-media-card">
-                <img src="assets/images/oberflaeche/systemwart-02.webp" width="1280" height="800" loading="lazy" alt="Seite Befund mit kritisch, beachten und Hinweisen">
+                <img src="assets/images/oberflaeche/systemwart-142-02.webp" width="1280" height="800" loading="lazy" alt="Seite Befund ohne kritische Punkte, ein Hinweis">
                 <figcaption><strong>Befund</strong>Was kritisch ist, was Beachtung verdient und welche Hinweise anstehen – hier „Wartung fällig“.</figcaption>
               </figure>
               <figure class="program-media-card">
-                <img src="assets/images/oberflaeche/systemwart-03.webp" width="1280" height="800" loading="lazy" alt="Änderungsprotokoll, noch ohne Einträge">
-                <figcaption><strong>Änderungsprotokoll</strong>Hier landet jeder Eingriff mit Zeitpunkt, Ziel und Zustand davor.</figcaption>
+                <img src="assets/images/oberflaeche/systemwart-142-03.webp" width="1280" height="800" loading="lazy" alt="Änderungsprotokoll mit vier Beispieleinträgen">
+                <figcaption><strong>Änderungsprotokoll</strong>Jeder Eingriff mit Zeitpunkt, Ziel und Zustand davor; vieles lässt sich mit einem Klick zurücknehmen.</figcaption>
               </figure>
               <figure class="program-media-card">
-                <img src="assets/images/oberflaeche/systemwart-04.webp" width="1280" height="800" loading="lazy" alt="Seite Aktualisierung mit eigener Fassung, Serverstand und Erklärung der Abfrage">
-                <figcaption><strong>Aktualisierung</strong>Eine Abfrage, eine Zahl: Fassung auf dem Server, Ergebnis und was dabei passiert.</figcaption>
+                <img src="assets/images/oberflaeche/systemwart-142-04.webp" width="1280" height="800" loading="lazy" alt="Seite Aktualisierung mit eigener Fassung und Bausteinliste">
+                <figcaption><strong>Aktualisierung</strong>Prüft selbst auf neue Fassungen, spielt nur Unterschriebenes ein und meldet neuere Bausteine.</figcaption>
               </figure>
             </div>
-
             <h3 class="program-media-gruppe">Einstellungen und Aussehen</h3>
             <div class="program-media-grid" aria-label="Einstellungen und Aussehen">
               <figure class="program-media-card">
-                <img src="assets/images/oberflaeche/systemwart-05.webp" width="1280" height="800" loading="lazy" alt="Einstellungen Beim Start und Darstellung">
-                <figcaption><strong>Beim Start und Darstellung</strong>Administratorrechte, Rechte behalten, Wiederherstellungspunkt beim Start, Startseite und Farbmodus.</figcaption>
+                <img src="assets/images/oberflaeche/systemwart-142-09.webp" width="1280" height="800" loading="lazy" alt="Einstellungen Beim Start">
+                <figcaption><strong>Beim Start</strong>Rechte, Wiederherstellungspunkt, Start mit Windows, Treiber- und Bausteinprüfung.</figcaption>
               </figure>
               <figure class="program-media-card">
-                <img src="assets/images/oberflaeche/systemwart-06.webp" width="1280" height="800" loading="lazy" alt="Einstellungen Messen und Sensortreiber PawnIO">
-                <figcaption><strong>Messen und Sensortreiber</strong>Takt der Live-Anzeigen, Temperaturen, Prozessorkerne, Speicherfresser-Grenze und der Sensortreiber PawnIO.</figcaption>
+                <img src="assets/images/oberflaeche/systemwart-142-10.webp" width="1280" height="800" loading="lazy" alt="Einstellungen Sensortreiber, Wartung und Eingriffe">
+                <figcaption><strong>Sensortreiber und Wartung</strong>Sensortreiber PawnIO mit geprüfter Signatur, Erinnerung an die Wartung, Nachfrage vor Eingriffen.</figcaption>
               </figure>
               <figure class="program-media-card">
-                <img src="assets/images/oberflaeche/systemwart-07.webp" width="1280" height="800" loading="lazy" alt="Einstellungen Wartung, Eingriffe, Ablage und Über">
-                <figcaption><strong>Wartung, Eingriffe und Ablage</strong>Erinnerung, Nachfrage vor jedem Eingriff, Datenordner, Schutzliste und Lizenzen.</figcaption>
+                <img src="assets/images/oberflaeche/systemwart-142-11.webp" width="1280" height="800" loading="lazy" alt="Einstellungen Ablage und Über">
+                <figcaption><strong>Ablage und Über</strong>Datenordner, Schutzliste der Dienste, Fassung und Lizenzen.</figcaption>
               </figure>
               <figure class="program-media-card">
-                <img src="assets/images/oberflaeche/systemwart-08.webp" width="1280" height="800" loading="lazy" alt="Seite Wartung im hellen Farbmodus">
+                <img src="assets/images/oberflaeche/systemwart-142-12.webp" width="1280" height="800" loading="lazy" alt="Seite Wartung im hellen Farbmodus">
                 <figcaption><strong>Heller Farbmodus</strong>Dieselbe Wartungsseite hell – wahlweise auch passend zu Windows.</figcaption>
               </figure>
             </div>
@@ -195,6 +224,9 @@
                 <li><strong>Nach Administratorrechten fragen</strong>Ohne Rechte bleiben Autostart, Dienste, Sensoren und Wiederherstellungspunkte leer.</li>
                 <li><strong>Rechte behalten</strong>Einmal zugestimmt, startet der Systemwart künftig ohne erneute Abfrage – über eine Aufgabe, die nur ihn selbst startet. Abschaltbar, der Deinstaller entfernt sie.</li>
                 <li><strong>Wiederherstellungspunkt beim Start</strong>Ist der jüngste Punkt älter als die Sperrfrist von Windows, legt der Systemwart still einen neuen an.</li>
+                <li data-fv-text-extra><strong>Mit Windows starten (Systemüberwachung)</strong>Nach der Anmeldung als kleines Überwachungsfenster, ohne Rechteabfrage.</li>
+                <li data-fv-text-extra><strong>Automatisch nach neueren Treibern suchen</strong>Höchstens einmal am Tag, abschaltbar.</li>
+                <li data-fv-text-extra><strong>Bausteine auf neuere Fassungen prüfen</strong>Höchstens einmal am Tag, meldet nur, lädt nie etwas nach.</li>
                 <li><strong>Womit das Programm aufmacht</strong>Jede der Seiten kann Startseite sein.</li>
               </ul>
             </article>
@@ -214,6 +246,7 @@
                 <li><strong>Sensortreiber PawnIO</strong>Liegt bei, wird nur auf Wunsch eingerichtet und wieder entfernt – vorher prüft der Systemwart Prüfsumme und Signatur.</li>
                 <li><strong>An die Wartung erinnern</strong>Nie, jede Woche, alle 2 Wochen oder jeden Monat.</li>
                 <li><strong>Vor jedem Eingriff nachfragen</strong>Zusätzliche Sicherheitsabfrage vor Löschen, Abschalten und Deinstallieren.</li>
+                <li data-fv-text-extra><strong>Temperaturwächter</strong>Auf der Seite „Lüfter“ ein- und ausschaltbar, Grenze 70–95 °C (ab Werk aus, Grenze 90 °C).</li>
               </ul>
             </article>
             <article class="einstellungs-gruppe">
@@ -221,7 +254,7 @@
               <ul class="einstellungs-liste">
                 <li><strong>Datenordner</strong>Einstellungen und Änderungsprotokoll öffnen, das Protokoll leeren oder die Einstellungen zurücksetzen.</li>
                 <li><strong>Schutzliste der Dienste</strong>Was nie angeboten wird, steht in einer eigenen Datei.</li>
-                <li><strong>Aktualisierung</strong>Beim Start still nachsehen oder von Hand – der Download öffnet nur den Browser, eingespielt wird von Hand.</li>
+                <li><strong>Aktualisierung</strong>Nachsehen beim Start und stündlich; eine neue Fassung lädt der Systemwart auf Knopfdruck und spielt sie nur ein, wenn Prüfsumme und Unterschrift des Herstellers stimmen.</li>
                 <li><strong>Über</strong>Fassung, Laufzeit und die Lizenzen aller mitgelieferten Bausteine.</li>
               </ul>
             </article>
@@ -239,6 +272,9 @@
             <li>Erklärungen zu jedem Punkt direkt im Programm</li>
             <li data-fv-text-extra>Räumt nie von selbst auf – erinnert nur</li>
             <li data-fv-text-extra>Läuft auch ohne Administratorrechte – dann mit weniger Angaben</li>
+            <li data-fv-text-extra>Lüfter nur nach bestandenem Prüflauf geregelt – Pumpen nie</li>
+            <li data-fv-text-extra>Temperaturwächter mit genauem Rückweg</li>
+            <li data-fv-text-extra>Aktualisiert sich selbst, nur mit Herstellerunterschrift</li>
           </ul>
         </section>
 
@@ -269,12 +305,12 @@
           <h2 id="download-pc-title">Download (PC-Version)</h2>
           <div class="download-slot">
             <h3>Programm herunterladen</h3>
-            <p>Installationsprogramm für Windows, Fassung 1.2.0, rund 111 MB. Für die meisten Aufgaben fragt der Systemwart beim Start nach Administratorrechten; ohne sie läuft er eingeschränkt weiter. Seit 1.1.0 aktualisiert er sich selbst: Neue, vom Hersteller unterschriebene Fassungen lädt er auf Knopfdruck herunter und spielt sie ein. Neu in 1.2.0: Autostart mit kleinem Überwachungsfenster (Prozessorlast, Arbeitsspeicher, Stromverbrauch, hungrigste Programme), ein- und ausschaltbar in den Einstellungen.</p>
-            <a class="button" href="https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases" target="_blank" rel="noopener">PC-Version herunterladen</a>
+            <p>Installationsprogramm für Windows, Fassung 1.4.2, rund 112 MB. Für die meisten Aufgaben fragt der Systemwart beim Start nach Administratorrechten; ohne sie läuft er eingeschränkt weiter. Er aktualisiert sich selbst: Neue, vom Hersteller unterschriebene Fassungen lädt er auf Knopfdruck herunter und spielt sie ein. Neu in 1.4: Lüftersteuerung, Temperaturwächter, Audio-Center und das kleine Überwachungsfenster.</p>
+            <a class="button" href="https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloSystemwart/FINNVELO.Systemwart.Setup.1.4.2.exe" target="_blank" rel="noopener">PC-Version herunterladen</a>
           </div>
           <div class="download-slot download-slot--muted">
             <h3>Hinweis</h3>
-            <p>Windows meldet bei unbekannten Programmen einen Warnhinweis. Über „Weitere Informationen“ → „Trotzdem ausführen“ lässt sich der Start fortsetzen.</p>
+            <p>Der Systemwart ist kostenlos und deshalb nicht mit einem gekauften Zertifikat signiert. Windows zeigt bei der Installation und bei der Rechteabfrage deshalb „Unbekannter Herausgeber“ und unter Umständen den Hinweis „Der Computer wurde durch Windows geschützt“ – über „Weitere Informationen“ → „Trotzdem ausführen“ geht es weiter. Seine Updates sichert der Systemwart trotzdem ab: Er spielt nur Fassungen ein, die mit dem geheimen Schlüssel des Herstellers unterschrieben sind.</p>
           </div>
         </section>
       </div>
