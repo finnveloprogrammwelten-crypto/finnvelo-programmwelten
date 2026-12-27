@@ -119,7 +119,7 @@
             <p><strong>Neu in 1.4:</strong> Der Systemwart steuert auf Wunsch die Lüfter. Jeder Anschluss wird zuerst in einem kurzen Prüflauf vermessen; geregelt wird nur, was diesen Prüflauf bestanden hat – mit Automatik in drei Profilen oder festem Wert. Pumpen einer Wasserkühlung regelt er nie. Ob die Steuerung geht, hängt vom Mainboard ab. Der <strong>Temperaturwächter</strong> bremst den Prozessor über den Energieplan, sobald er eine einstellbare Grenze erreicht (Boost aus, dann weniger Höchstleistung), und gibt ihn wieder frei, wenn er abgekühlt ist; die ursprünglichen Werte stellt er genau wieder her. Für eine feste Grenze im BIOS gibt es eine druckbare Anleitung. Das <strong>Audio-Center</strong> zeigt alle Audiogeräte mit Lautstärke, Stumm und Standardgerät.</p>
             <p>Das Programm ist in fünf Bereiche gegliedert. <strong>Prüfen</strong> zeigt die Übersicht, eine Startanalyse mit den Bremsern beim Hochfahren, die Auslastung live, den Befund, die Stabilität mit Abstürzen und einen Verlauf. <strong>Hardware</strong> liest Prozessor, Arbeitsspeicher, Grafik, Datenträger, System, Lüfter und Audio aus. <strong>Aufräumen</strong> umfasst Wartung, Altlasten, Autostart, Dienste, Aufgabenplanung, Programme und Speicherfresser. <strong>Erneuern</strong> kümmert sich um Treiber, Mainboard und Leistung, <strong>Absichern</strong> um Wiederherstellungspunkte und das Änderungsprotokoll.</p>
             <p>Die Wartung führt auf Knopfdruck durch fünf Schritte: absichern, unbedenkliche Altlasten entfernen, bei Microsoft nach Treiber-Updates suchen, den Komponentenspeicher prüfen und Stabilität und Befund neu einlesen. Der Systemwart räumt nie von selbst auf – er erinnert nur, ab Werk alle 30 Tage.</p>
-            <p>Auf Wunsch startet der Systemwart mit Windows und zeigt ein kleines, immer oben liegendes Überwachungsfenster: Prozessor, Grafikkarte, Arbeits- und Grafikspeicher je mit den größten Verbrauchern, dazu Temperaturen, Stromverbrauch und Lüfter. Ein großer Knopf oben in der Seitenleiste schiebt das Hauptprogramm jederzeit in dieses kleine Fenster.</p>
+            <p>Auf Wunsch startet der Systemwart mit Windows und zeigt ein kleines, immer oben liegendes Überwachungsfenster: Prozessor, Grafikkarte, Arbeits- und Grafikspeicher je mit den größten Verbrauchern, dazu Temperaturen, Stromverbrauch und Lüfter. Ein großer Knopf oben in der Seitenleiste schiebt das Hauptprogramm jederzeit in dieses kleine Fenster. In seiner Kopfzeile sitzt ein Standby-Schalter: Eingeschaltet geht Windows nicht mehr wegen Leerlauf in den Standby, per Rechtsklick bleibt auch der Bildschirm an. Er ändert keine Energieeinstellungen und gilt nur, solange der Systemwart läuft.</p>
             <p>Systemkritische Dienste und Einträge stehen auf einer Schutzliste und werden gar nicht erst angeboten. Temperaturen, Lüfter und Takt liest eine mitgelieferte Sensorbibliothek; für Prozessor, Mainboard und Speicherriegel lässt sich auf Wunsch der quelloffene Sensortreiber PawnIO einrichten, dessen Prüfsumme und Signatur das Programm vorher kontrolliert.</p>
           </div>
 
@@ -139,7 +139,7 @@
             <article data-fv-text-extra><h3>Lüftersteuerung</h3><p>Prüflauf je Anschluss, dann Automatik oder fester Wert; Pumpen sind gesperrt, „Alles zurück an das BIOS“ ist nie gesperrt.</p></article>
             <article data-fv-text-extra><h3>Temperaturwächter</h3><p>Bremst den Prozessor ab einer einstellbaren Grenze über den Energieplan und gibt ihn wieder frei.</p></article>
             <article data-fv-text-extra><h3>Audio-Center</h3><p>Alle Audiogeräte mit Lautstärke, Stumm und Standardgerät auf einen Blick.</p></article>
-            <article data-fv-text-extra><h3>Überwachungsfenster</h3><p>Klein, immer oben, mit Windows startbar: Last, Temperaturen, Strom und die größten Verbraucher je Bauteil.</p></article>
+            <article data-fv-text-extra><h3>Überwachungsfenster</h3><p>Klein, immer oben, mit Windows startbar: Last, Temperaturen, Strom und die größten Verbraucher je Bauteil, dazu ein Schalter gegen den Standby.</p></article>
             <article data-fv-text-extra><h3>Aktualisiert sich selbst</h3><p>Nur Fassungen mit der Unterschrift des Herstellers; eingespielt wird auf Knopfdruck.</p></article>
           </div>
         </section>
@@ -168,8 +168,8 @@
                 <figcaption><strong>Audio-Center</strong>Alle Audiogeräte mit Lautstärke, Stumm und Standardgerät.</figcaption>
               </figure>
               <figure class="program-media-card">
-                <img src="assets/images/oberflaeche/systemwart-142-13.webp" width="1280" height="800" loading="lazy" alt="Kleines Überwachungsfenster mit Auslastung, Temperaturen und größten Verbrauchern">
-                <figcaption><strong>Überwachungsfenster</strong>Klein und immer oben: Prozessor, Grafikkarte, Arbeits- und Grafikspeicher mit den größten Verbrauchern, Wächter und Lüfter.</figcaption>
+                <img src="assets/images/oberflaeche/systemwart-143-13.webp" width="1280" height="800" loading="lazy" alt="Kleines Überwachungsfenster mit Standby-Schalter, Auslastung, Temperaturen und größten Verbrauchern">
+                <figcaption><strong>Überwachungsfenster</strong>Klein und immer oben: Prozessor, Grafikkarte, Arbeits- und Grafikspeicher mit den größten Verbrauchern, Wächter und Lüfter – oben der Standby-Schalter.</figcaption>
               </figure>
             </div>
             <h3 class="program-media-gruppe">Pflegen und Absichern</h3>
@@ -305,8 +305,8 @@
           <h2 id="download-pc-title">Download (PC-Version)</h2>
           <div class="download-slot">
             <h3>Programm herunterladen</h3>
-            <p>Installationsprogramm für Windows, Fassung 1.4.2, rund 112 MB. Für die meisten Aufgaben fragt der Systemwart beim Start nach Administratorrechten; ohne sie läuft er eingeschränkt weiter. Er aktualisiert sich selbst: Neue, vom Hersteller unterschriebene Fassungen lädt er auf Knopfdruck herunter und spielt sie ein. Neu in 1.4: Lüftersteuerung, Temperaturwächter, Audio-Center und das kleine Überwachungsfenster.</p>
-            <a class="button" href="https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloSystemwart/FINNVELO.Systemwart.Setup.1.4.2.exe" target="_blank" rel="noopener">PC-Version herunterladen</a>
+            <p>Installationsprogramm für Windows, Fassung 1.4.3, rund 112 MB. Für die meisten Aufgaben fragt der Systemwart beim Start nach Administratorrechten; ohne sie läuft er eingeschränkt weiter. Er aktualisiert sich selbst: Neue, vom Hersteller unterschriebene Fassungen lädt er auf Knopfdruck herunter und spielt sie ein. Neu in 1.4: Lüftersteuerung, Temperaturwächter, Audio-Center und das kleine Überwachungsfenster mit Standby-Blocker.</p>
+            <a class="button" href="https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloSystemwart/FINNVELO.Systemwart.Setup.1.4.3.exe" target="_blank" rel="noopener">PC-Version herunterladen</a>
           </div>
           <div class="download-slot download-slot--muted">
             <h3>Hinweis</h3>
