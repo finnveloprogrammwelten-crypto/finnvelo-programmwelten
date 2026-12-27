@@ -214,6 +214,22 @@
   // startet das Video sofort (autoplay). Vorteil: Abspielen wird zuverlaessig
   // gezaehlt (Klicks IM fremden iframe sind technisch nicht erfassbar) und es wird
   // erst beim Klick Kontakt zu YouTube aufgenommen.
+  // Vorschaubild (27.12.2026, Wunsch Tatorasa): das grosse (1280 px), sonst das
+  // kleine (480 px). Fehlt das grosse, antwortet YouTube mit 404 bzw. einem
+  // 120 px breiten Ersatzbild - daher Fehler- und Breitenpruefung.
+  function ytVorschau(el, id) {
+    var basis = 'https://i.ytimg.com/vi/' + id + '/';
+    var klein = function () { el.style.backgroundImage = "url('" + basis + "hqdefault.jpg')"; };
+    var gross = new Image();
+    gross.onload = function () {
+      if (gross.naturalWidth > 120) el.style.backgroundImage = "url('" + basis + "maxresdefault.jpg')";
+      else klein();
+    };
+    gross.onerror = klein;
+    gross.src = basis + 'maxresdefault.jpg';
+  }
+  window.fvYtVorschau = ytVorschau;
+
   function setupVideoFacades() {
     injectStyles();
     var iframes = document.querySelectorAll('.video-embed iframe[src*="youtube"]');
@@ -231,7 +247,7 @@
       facade.type = 'button';
       facade.className = 'fv-video-facade';
       facade.setAttribute('aria-label', title + ' abspielen');
-      facade.style.backgroundImage = "url('https://i.ytimg.com/vi/" + videoId + "/hqdefault.jpg')";
+      ytVorschau(facade, videoId);
       facade.innerHTML = '<span class="fv-video-play" aria-hidden="true"></span>';
       parent.replaceChild(facade, iframe);
 
@@ -1016,7 +1032,7 @@
       facade.type = 'button';
       facade.className = 'fv-video-facade';
       facade.setAttribute('aria-label', 'Video abspielen');
-      facade.style.backgroundImage = "url('https://i.ytimg.com/vi/" + id + "/hqdefault.jpg')";
+      if (window.fvYtVorschau) window.fvYtVorschau(facade, id);
       facade.innerHTML = '<span class="fv-video-play" aria-hidden="true"></span>';
       facade.addEventListener('click', function () {
         try {
