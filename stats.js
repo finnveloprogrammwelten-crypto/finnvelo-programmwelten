@@ -1005,7 +1005,9 @@
         box.className = 'video-embed fv-video-box';
         var p = h.nextElementSibling;
         while (p && p.tagName !== 'P') p = p.nextElementSibling;
-        if (p) p.style.display = 'none';
+        // hidden statt style.display: applyHidden laeuft danach und nimmt bei
+        // allen nicht versteckten Textfeldern display wieder heraus (27.12.2026)
+        if (p) p.hidden = true;
         h.parentNode.insertBefore(box, h.nextSibling);
       }
       var host = 'https://www.youtube-nocookie.com';
