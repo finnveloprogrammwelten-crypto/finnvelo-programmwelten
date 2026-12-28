@@ -1941,15 +1941,15 @@ export class Counter extends DurableObject {
                        heisst jetzt Lesezeit. */
                     paket: "de.finnvelo.lesetagebuch" },
         /* Lorcana / TCG Sammelmappe: vorbelegt mit der jeweils zuletzt hochgeladenen Fassung (Stand
-           24.12.2026: PC 1.3.51, App 1.2.56). Ein in der Kachel "Aktualisierung"
+           28.12.2026: PC 1.3.52, App 1.2.57). Ein in der Kachel "Aktualisierung"
            gespeicherter Eintrag hat Vorrang. */
-        "lorcana-pc": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10351, versionName: "1.3.51",
-                        apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-Einrichtung-1.3.51.exe",
-                        sha256: "257367d722899c770675bbabd276a61f828543f14bac3239ebaddb8d13a5596c",
-                        hinweise: "Kleine Korrektur im Deck-Generator: Der Hinweis, „Gründlich“ baue 4 bis 9 Punkte stärkere Decks als „Schnell“, ist entfernt – er beruhte auf einer alten Messung, die für den heutigen Generator nicht mehr gilt." },
-        "lorcana-android": { schluessel: "FINNVELO-LORCANA-ANDROID", versionCode: 10256, versionName: "1.2.56",
-                             apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.2.56.apk",
-                             hinweise: "Kleine Korrektur im Deck-Generator: Der Hinweis, „Gründlich“ baue 4 bis 9 Punkte stärkere Decks als „Schnell“, ist entfernt – er beruhte auf einer alten Messung, die für den heutigen Generator nicht mehr gilt." },
+        "lorcana-pc": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10352, versionName: "1.3.52",
+                        apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-Einrichtung-1.3.52.exe",
+                        sha256: "3a4ad7cc8969e9ec48a8d3107afd14f58f0edd29618bf099394e7122242dfc7a",
+                        hinweise: "Einkaufen: Decks kommen nur noch in die Einkaufsliste, wenn du unter „Meine Decks“ oder im Deckbau „In die Einkaufsliste einfügen“ wählst – nach dem Update ist die Einkaufsliste deshalb zunächst leer, die Wunschliste aus der Kamera-Erfassung bleibt. Neu sind „Alle markieren“ und „Markierte entfernen“ (die Decks bleiben unter „Meine Decks“) sowie „Alle zuklappen“; zugeklappte Listen bleiben zu, auch nach einem Neustart. Außerdem ragt der Knopf unter „Meine Decks“ nicht mehr über den Rand." },
+        "lorcana-android": { schluessel: "FINNVELO-LORCANA-ANDROID", versionCode: 10257, versionName: "1.2.57",
+                             apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.2.57.apk",
+                             hinweise: "Einkaufen: Decks kommen nur noch in die Einkaufsliste, wenn du unter „Meine Decks“ oder im Deckbau „In die Einkaufsliste einfügen“ wählst – nach dem Update ist die Einkaufsliste deshalb zunächst leer, die Wunschliste aus der Kamera-Erfassung bleibt. Neu sind „Alle markieren“ und „Markierte entfernen“ (die Decks bleiben unter „Meine Decks“) sowie „Alle zuklappen“; zugeklappte Listen bleiben zu, auch nach einem Neustart. Außerdem ragt der Knopf unter „Meine Decks“ nicht mehr über den Rand." },
         /* Mac (Universal-DMG) und Linux/Steam Deck (AppImage): Aufbau wie lorcana-pc, gleicher Schlüssel. */
         "lorcana-mac": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10351, versionName: "1.3.51",
                          apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.51-universal.dmg",
