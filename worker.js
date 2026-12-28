@@ -1941,15 +1941,15 @@ export class Counter extends DurableObject {
                        heisst jetzt Lesezeit. */
                     paket: "de.finnvelo.lesetagebuch" },
         /* Lorcana / TCG Sammelmappe: vorbelegt mit der jeweils zuletzt hochgeladenen Fassung (Stand
-           28.12.2026: PC 1.3.52, App 1.2.57). Ein in der Kachel "Aktualisierung"
+           28.12.2026: PC 1.3.53, App 1.2.58). Ein in der Kachel "Aktualisierung"
            gespeicherter Eintrag hat Vorrang. */
-        "lorcana-pc": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10352, versionName: "1.3.52",
-                        apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-Einrichtung-1.3.52.exe",
-                        sha256: "3a4ad7cc8969e9ec48a8d3107afd14f58f0edd29618bf099394e7122242dfc7a",
-                        hinweise: "Einkaufen: Decks kommen nur noch in die Einkaufsliste, wenn du unter „Meine Decks“ oder im Deckbau „In die Einkaufsliste einfügen“ wählst – nach dem Update ist die Einkaufsliste deshalb zunächst leer, die Wunschliste aus der Kamera-Erfassung bleibt. Neu sind „Alle markieren“ und „Markierte entfernen“ (die Decks bleiben unter „Meine Decks“) sowie „Alle zuklappen“; zugeklappte Listen bleiben zu, auch nach einem Neustart. Außerdem ragt der Knopf unter „Meine Decks“ nicht mehr über den Rand." },
-        "lorcana-android": { schluessel: "FINNVELO-LORCANA-ANDROID", versionCode: 10257, versionName: "1.2.57",
-                             apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.2.57.apk",
-                             hinweise: "Einkaufen: Decks kommen nur noch in die Einkaufsliste, wenn du unter „Meine Decks“ oder im Deckbau „In die Einkaufsliste einfügen“ wählst – nach dem Update ist die Einkaufsliste deshalb zunächst leer, die Wunschliste aus der Kamera-Erfassung bleibt. Neu sind „Alle markieren“ und „Markierte entfernen“ (die Decks bleiben unter „Meine Decks“) sowie „Alle zuklappen“; zugeklappte Listen bleiben zu, auch nach einem Neustart. Außerdem ragt der Knopf unter „Meine Decks“ nicht mehr über den Rand." },
+        "lorcana-pc": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10353, versionName: "1.3.53",
+                        apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-Einrichtung-1.3.53.exe",
+                        sha256: "5fe065b397caed1c80e90a760f6531fe4481418175d82401ecc8d1655ff5fda3",
+                        hinweise: "Fehlende Lorcana-Promos: 35 Promos, die Cardmarket führt, die Kartendaten aber noch nicht (etwa Challenge-Promos, die EPCOT-Reihe und die Promo-Reihen P1–P4), stehen jetzt mit Cardmarket-Preis in der Sammlung; kommen sie später in die Kartendaten, ziehen deine Exemplare von selbst zum richtigen Druck um. Erkennt die Kamera eine Karte nicht, liest das Programm den Kartentext, findet die Karte darüber und lernt ihr Bild – sonst sieht es nach neuen Kartendaten und meldet, wenn sie weiter fehlt." },
+        "lorcana-android": { schluessel: "FINNVELO-LORCANA-ANDROID", versionCode: 10258, versionName: "1.2.58",
+                             apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.2.58.apk",
+                             hinweise: "Fehlende Lorcana-Promos: 35 Promos, die Cardmarket führt, die Kartendaten aber noch nicht (etwa Challenge-Promos, die EPCOT-Reihe und die Promo-Reihen P1–P4), stehen jetzt mit Cardmarket-Preis in der Sammlung; kommen sie später in die Kartendaten, ziehen deine Exemplare von selbst zum richtigen Druck um. Erkennt die Kamera eine Karte nicht, liest das Programm den Kartentext, findet die Karte darüber und lernt ihr Bild – sonst sieht es nach neuen Kartendaten und meldet, wenn sie weiter fehlt." },
         /* Mac (Universal-DMG) und Linux/Steam Deck (AppImage): Aufbau wie lorcana-pc, gleicher Schlüssel. */
         "lorcana-mac": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10352, versionName: "1.3.52",
                          apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.52-universal.dmg",
