@@ -1951,14 +1951,14 @@ export class Counter extends DurableObject {
                              apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.2.57.apk",
                              hinweise: "Einkaufen: Decks kommen nur noch in die Einkaufsliste, wenn du unter „Meine Decks“ oder im Deckbau „In die Einkaufsliste einfügen“ wählst – nach dem Update ist die Einkaufsliste deshalb zunächst leer, die Wunschliste aus der Kamera-Erfassung bleibt. Neu sind „Alle markieren“ und „Markierte entfernen“ (die Decks bleiben unter „Meine Decks“) sowie „Alle zuklappen“; zugeklappte Listen bleiben zu, auch nach einem Neustart. Außerdem ragt der Knopf unter „Meine Decks“ nicht mehr über den Rand." },
         /* Mac (Universal-DMG) und Linux/Steam Deck (AppImage): Aufbau wie lorcana-pc, gleicher Schlüssel. */
-        "lorcana-mac": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10351, versionName: "1.3.51",
-                         apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.51-universal.dmg",
-                         sha256: "2f9c3d09a8dabeda29c21203b1978a064a5d3a8cc64a220dee05975f4d3367de",
-                         hinweise: "Kleine Korrektur im Deck-Generator: Der Hinweis, „Gründlich“ baue 4 bis 9 Punkte stärkere Decks als „Schnell“, ist entfernt – er beruhte auf einer alten Messung, die für den heutigen Generator nicht mehr gilt." },
-        "lorcana-linux": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10351, versionName: "1.3.51",
-                           apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.51-x86_64.AppImage",
-                           sha256: "5029c9c8d8d048aa1942fd1b2a8c89cd131e0dcb58dcef9fe97590354d2cc383",
-                           hinweise: "Kleine Korrektur im Deck-Generator: Der Hinweis, „Gründlich“ baue 4 bis 9 Punkte stärkere Decks als „Schnell“, ist entfernt – er beruhte auf einer alten Messung, die für den heutigen Generator nicht mehr gilt." },
+        "lorcana-mac": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10352, versionName: "1.3.52",
+                         apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.52-universal.dmg",
+                         sha256: "7d3286db2664ab8d6bb0eab5f0b121366d95d455c7eb87bfb812cdf56ff54967",
+                         hinweise: "Einkaufen: Decks kommen nur noch in die Einkaufsliste, wenn du unter „Meine Decks“ oder im Deckbau „In die Einkaufsliste einfügen“ wählst – nach dem Update ist die Einkaufsliste deshalb zunächst leer, die Wunschliste aus der Kamera-Erfassung bleibt. Neu sind „Alle markieren“ und „Markierte entfernen“ (die Decks bleiben unter „Meine Decks“) sowie „Alle zuklappen“; zugeklappte Listen bleiben zu, auch nach einem Neustart. Außerdem ragt der Knopf unter „Meine Decks“ nicht mehr über den Rand." },
+        "lorcana-linux": { schluessel: "FINNVELO-LORCANA-PC", versionCode: 10352, versionName: "1.3.52",
+                           apk: "https://github.com/finnveloprogrammwelten-crypto/finnvelo-programmwelten/releases/download/FinnveloLorcana/FINNVELO-TCG-Sammelmappe-1.3.52-x86_64.AppImage",
+                           sha256: "79159c06054c41bd9dff6d99e81656249b9d6bab22da034b7f274616d977e2c8",
+                           hinweise: "Einkaufen: Decks kommen nur noch in die Einkaufsliste, wenn du unter „Meine Decks“ oder im Deckbau „In die Einkaufsliste einfügen“ wählst – nach dem Update ist die Einkaufsliste deshalb zunächst leer, die Wunschliste aus der Kamera-Erfassung bleibt. Neu sind „Alle markieren“ und „Markierte entfernen“ (die Decks bleiben unter „Meine Decks“) sowie „Alle zuklappen“; zugeklappte Listen bleiben zu, auch nach einem Neustart. Außerdem ragt der Knopf unter „Meine Decks“ nicht mehr über den Rand." },
         /* Haus- und Gartenplaner, alte HTML-Datei 1.0.1 (Felder wie dort: version, url, notes): seit 22.11.2026
            Verweis auf das Windows-Programm (Stand 2.0.21). Ein in der Datenbank gespeicherter Eintrag hat Vorrang. */
         "haus-und-gartenplaner": { programm: "FINNVELO-HAUS-UND-GARTENPLANER", version: "2.0.21", versionName: "2.0.21",
